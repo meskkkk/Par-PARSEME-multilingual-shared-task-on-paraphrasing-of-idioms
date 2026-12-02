@@ -1,0 +1,10 @@
+{
+ "run": "B1",
+ "source": "idiom | hybrid",
+ "seed": 2027,
+ "N_EXAMPLES": 4,
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3,
+ "base": "Member 1 Run 4"
+}
