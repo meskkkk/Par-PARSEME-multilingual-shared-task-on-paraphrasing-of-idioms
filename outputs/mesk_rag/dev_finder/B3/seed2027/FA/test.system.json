@@ -1,0 +1,418 @@
+[
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s3",
+    "prediction": "ستاره‌شناسان می‌گویند که احتمالاً اولین سیاره خارج از منظومه شمسی را دیده باشند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s30",
+    "prediction": "در سال ۱۹۴۹ به تحصیل در رشته هنرهای زیبا در دانشگاه چارلز پراگ شروع کرد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s123",
+    "prediction": "یک فروشگاه او را متوقف می‌کند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s209",
+    "prediction": "دهانش خالی است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s498",
+    "prediction": "اما دیشب برنامه شما را دیدم و از آن دور شدم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s604",
+    "prediction": "این مورد را که شما گفتید من دو بخش می‌کنم: ضبط و ساخت فیلم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s783",
+    "prediction": "این خیلی خاص است و در مدت پنجاه سال در هر مملکت یک مورد این جوری می‌شود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s831",
+    "prediction": "چون الان ادبیات جوان ما این جوری است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s849",
+    "prediction": "سریال این طور خیلی داشتیم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s911",
+    "prediction": "برای خیلی‌ها تصور این حالت خیلی مشکل است که رایس این جمع فرهنگی به این صورت باشد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s989",
+    "prediction": "آن فضای گزندگی قابل پیش بینی است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1029",
+    "prediction": "حالا سریال‌های دیگر چرا به این صورت است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1051",
+    "prediction": "اتفاقا این خوب است؛ این هم سؤال است و هم پیشنهاد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1057",
+    "prediction": "در قسمت دوازدهم سریال زن و شوهری هستند که در دادگاه خیلی راحت از هم می‌گذارند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1069",
+    "prediction": "می فهمید؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1303",
+    "prediction": "نسل دوم انقلاب از این اعتماد به نفس محروم است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1371",
+    "prediction": "ما دیگر حوصله‌مان تمام شد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1470",
+    "prediction": "به عبدالله‌بن‌زبیر گفت: سه چیز به تو می‌گویم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1554",
+    "prediction": "در رقابتهای دونفره مردان تیم تایوان و در رده زنان تیم دونفره کره جنوبی به مقام اول آسیا دست یافتند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1729",
+    "prediction": "اگر دارای ناهنجاری هستید!"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1832",
+    "prediction": "بارزی‌برون به هزینهٔ برگزاری مراسم عروسی و میزان شیرخوردن می‌گویند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1888",
+    "prediction": "لبخند او به دیدهٔ نمناک صبحگاه زیباتر از شکوفهٔ باران به نمایش درآمد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s99",
+    "prediction": "مریم نخودی می‌خندد و دندانهای کرم‌خورده - اما ناچیز - نمایان می‌شود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s141",
+    "prediction": "ردیف میانی نیمکت‌ها اولی: منم هستم ا… ببین."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s195",
+    "prediction": "گزها را در نیمکت محل می‌دهد؛ به بچه‌ها می‌نگرد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s285",
+    "prediction": "احمد چشم خود را ببندد که «بهتر ببیند»."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s362",
+    "prediction": "لب به خنده می‌گشاید و دندانهای کرم‌خورده - اما نازش - نمایان می‌شود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s385",
+    "prediction": "لحظه‌ای همگی مریم را می فهمند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s399",
+    "prediction": "احمد دست پدر را می‌گیرد و پا می‌گیرد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s454",
+    "prediction": "یعنی منابع تحقیقات دانشگاهی یا آکادمیک هم داشتید یا ایده‌های جامعه‌شناسی؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s469",
+    "prediction": "چون این سؤالی است که خودم نشستم ببینم که راهکاری در برنامه می‌بینم یا نه."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s608",
+    "prediction": "به جرات می‌توانم بگویم که شکلی که از این برنامه در ابتدای کار داشتیم با شکلی که الان به دست آوردیم، کاملاً متفاوت است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s650",
+    "prediction": "خانم یوسفی در حال انجام کار است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s708",
+    "prediction": "این بخش از تحقیقات معطوف به ارائه برنامه‌های مذهبی از شبکه‌های جدید تلویزیون است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s759",
+    "prediction": "تفاوت در نوع تعارضات بچه‌های جدید با بچه‌های قدیم است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s764",
+    "prediction": "در برنامه‌های تلویزیونی که بچه‌های ما می‌گیرند، خیلی از این افراد تحت تأثیر نمی‌شوند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1129",
+    "prediction": "یعنی در سریال‌ها حرکت آدمها و غذا خوردنشان را نمی‌بینیم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1133",
+    "prediction": "در کارهای من خیلی از آدمها به دستشویی می روند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1138",
+    "prediction": "مثلا در سری قبل «داستان یک شهر»، موبایل یکی از بچه‌ها می‌افتد در دستشویی."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1257",
+    "prediction": "ماجرا به این صورت بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1544",
+    "prediction": "تیم فوتسال ایران هر چهار دیدار مرحله مقدماتی را با پیروزی کامل پشت سر گذاشت."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1977",
+    "prediction": "این افراد و چهره‌های صاحب نفوذ به‌خوبی می‌دانند که قدرت واقعی، متعلق به مردم است، نه زور و سرنیزه و قوه قهریه."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s51",
+    "prediction": "قدرت جذاب کننده طراحی و مهارت فنی او، حتی در کارهای بسیار ساده‌اش بخوبی ملموس است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s296",
+    "prediction": "مادر سفره را روی تخت پهن کرده است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s313",
+    "prediction": "مادر: آهان، کمی سر گرم شدی."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s328",
+    "prediction": "مادر آبلیمو به یک سر و رادیو در سر دیگر می‌آید."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s329",
+    "prediction": "رادیو را کنار تخت، و شیشه پر از آب را در سفره می‌نهد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s350",
+    "prediction": "احمد با شانه دست را به پشت می‌گذارد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s437",
+    "prediction": "واقعا جاهایی بزرگترین آدمها هم دست به بزرگترین کلاهبرداری می‌زنند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s481",
+    "prediction": "ما آمدیم گفتیم آقا دلم می‌خواست که به ما کمک کند…"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s531",
+    "prediction": "مثلا یکی از نمونه‌ها در تیتراژ پایانی برنامه دو تا نوازنده نوجوان هستند و یکی از آن‌ها در یکی از چشمهایش یک غده دارد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s552",
+    "prediction": "آیا ممکن بود این‌ها ورزشکار باشند؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s775",
+    "prediction": "دوره قهرمانی و این حرفها گذشته."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s981",
+    "prediction": "یک نفر می‌رود خواستگاری و هفت تیر می‌کشد و یکی را می‌کشد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1038",
+    "prediction": "ببینید ما در سری قبل قسمتی داشتیم که به خوبی پایان یافت."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1043",
+    "prediction": "در آن مورد لازم بود که قصه با فرجام خوب باشد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1100",
+    "prediction": "با این شرایط، باید تغییری در دلش پیش بیاید."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1114",
+    "prediction": "نفرتی بین خودش و بچه‌های دیگر پیدا شد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1461",
+    "prediction": "مزرعه‌ای که در آن محل بود و درآمد آن سالی هشت هزار دینار بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1644",
+    "prediction": "مجسمه‌هایی مرمرین که از معبد پارتنون که در مالزی قرار داشته‌اند موضوع یکی از بحث‌های امروز میراث فرهنگی است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1731",
+    "prediction": "ملاک ما برای انتخاب مجریان تلویزیونی فراتر از این مسائل معمولی است!"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1781",
+    "prediction": "منبع اصلی کربوهیدرات جانوری شیر است که حاوی شکر فراوان است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1895",
+    "prediction": "علی حجتی کرمانی در سال ۱۳۶۱ در خانواده‌ای اصیل و روحانی در شهر کرمان به دنیا آمد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s2",
+    "prediction": "واشنگتن - منبع خبری"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s57",
+    "prediction": "فیلمنامه کوتاه نسرین صالحی وسوسه"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s61",
+    "prediction": "مادر! پا کن!"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s63",
+    "prediction": "مادر: احمد بیا، مدرسه‌ات دیر شد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s175",
+    "prediction": "معلم بچه‌ها را از زیر نظر می‌گذراند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s210",
+    "prediction": "با دو دست، با سری خمیده، گوشه زرورق را به قطع می‌کند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s211",
+    "prediction": "صدای زرورق او را از نگرانی می‌کند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s375",
+    "prediction": "مکث کن، دلمو خون نکن، دم غروبی."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s445",
+    "prediction": "مشاجره و دعوا، بچه تا این‌ها را به خارج می‌برد…"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s499",
+    "prediction": "گفتم همین یکی هم اگر باشد خوب است؛ اما من مطلب شما را درست متوجه نشدم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s964",
+    "prediction": "اولا شما وقتی سراغ موضوعی مثل فقر می‌روید، حتما باید جایی بروید که محله‌ای فقیرنشین باشد و دیگر شما نمی‌توانید در یک آپارتمان بنشینید و در سه روز پنجاه دقیقه در آن زمان بمانید و پول حسابی بگیرید."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1023",
+    "prediction": "اتفاقا تماشاگر راضی‌تر بود و همیشه دیده بود که با هم می‌رسند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1091",
+    "prediction": "حالا چیزی که به نظرتان نمی‌رسید؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1128",
+    "prediction": "چیز دیگری در کار این‌ها هست که در سریال‌های دیگر چیزی به اسم روزمره نمی‌بینی."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1164",
+    "prediction": "در «داستان یک شهر» چه طور است؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1316",
+    "prediction": "جنابعالی یکی از افراد معروف فرهنگی کشور نیز می‌باشید."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1358",
+    "prediction": "حالا ما ۱۶ ساله شده‌ایم."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1432",
+    "prediction": "معاویه در هر قبیله‌ای نماینده‌ای را انتخاب کرده بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1884",
+    "prediction": "کلک بهار نقش نگاه پگاه را از گرده‌های باران کشیده بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1964",
+    "prediction": "مروری بر نتایج سه مورد انتخابات ریاست‌جمهوری سال ۷۶، شوراهای اسلامی شهر و روستا سال ۷۷ و مجلس ششم سال ۷۸ این واقعیت را به‌خوبی، روشن و آشکار می‌سازد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s17",
+    "prediction": "استفاده از بالش‌های پر از بیماران مبتلا به آسم، مناسبتر از بالش‌های ساخته‌شده از الیاف‌ مصنوعی است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s28",
+    "prediction": "پدرش کارگر راه‌آهن بود و تامین معاش زندگی برایش سخت بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s87",
+    "prediction": "احمد: دلم چیزی می‌گیرد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s171",
+    "prediction": "سکوت بر کلاس حاکم می شود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s256",
+    "prediction": "به نرده‌های پارک رسیده‌اند و حال راهشان از هم جدا می‌شود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s270",
+    "prediction": "دختربچه از خانه می رود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s340",
+    "prediction": "پدر متوجه نگاه مادر می‌شود و به احمد نگاه می‌کند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s363",
+    "prediction": "پدر لحظه‌ای مریم را می‌نگرد و بار دیگر صدای مادر، او را به احمد می‌رساند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s621",
+    "prediction": "خیلی از صاحب‌نظران معتقدند که شرط تحقیق اجتماعی موفق این است که محقق عادلانه باشد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s644",
+    "prediction": "خط قرمز چیزی که در تلویزیون مشخص نیست و لازمه‌اش این است که بنشینند و قانونی کنند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s766",
+    "prediction": "چرا تنش کمتر شد؟"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s921",
+    "prediction": "بعد دیدیم که نه، اتفاقا عکس آن افتاد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s957",
+    "prediction": "هیچ قانون نوشته‌شده‌ای در سازمان صداوسیما نداریم که بگوید آقا این موضوع را نباید به دیگران بگویید."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s978",
+    "prediction": "قسمت چهارم به ترتیب معکوس شد."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1246",
+    "prediction": "آقای خاتمی از جریان اصلاحات پشت سر گذاشته است!"
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1367",
+    "prediction": "هشتاد روز کم بود، چند ماه دیگر می‌خواهد آدم را بگذارد به کار."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1543",
+    "prediction": "تیم ملی داخل سالن ایران در رقابتهای دور مقدماتی جام جهانی با تیم‌های ژاپن، ماکااو، قرقیزستان و ازبکستان در یک گروه بود."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1556",
+    "prediction": "تیم‌های کره جنوبی و ژاپن مشترکاً عنوان سوم را کسب کردند."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1861",
+    "prediction": "تعداد مراجعات در ماه آخر بارداری هفته‌ای یک بار و در ماهگی هفت دو هفته یک بار است."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1927",
+    "prediction": "راه‌آهن سرخس ۵۳ میلیون دلار حق عبور گرفت."
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1949",
+    "prediction": "این که نمی‌شود در گفت و گو همه‌اش به گویش خود گویا باشد."
+  }
+]
