@@ -1,0 +1,14 @@
+{
+ "run": "C6",
+ "label": "mix 3 ih + 3 sd + meaning + encoder marks",
+ "examples": {
+  "ih": 3,
+  "sd": 3
+ },
+ "meaning": true,
+ "marks": "encoder",
+ "seed": 42,
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3
+}

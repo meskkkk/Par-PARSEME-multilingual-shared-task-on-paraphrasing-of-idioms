@@ -1,0 +1,14 @@
+{
+ "run": "C1",
+ "label": "mix 2 ih + 2 sd",
+ "examples": {
+  "ih": 2,
+  "sd": 2
+ },
+ "meaning": false,
+ "marks": "e2",
+ "seed": 13,
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3
+}
