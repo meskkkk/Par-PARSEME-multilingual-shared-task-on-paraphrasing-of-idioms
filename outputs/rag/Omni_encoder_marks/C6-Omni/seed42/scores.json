@@ -1,0 +1,111 @@
+{
+  "macro_masked_bertscore": 68.39,
+  "n_langs_divided_by": 13,
+  "share_idiom_not_removed": 0.1686,
+  "per_language": {
+    "EL": {
+      "masked_bertscore": 72.27,
+      "n_sentences": 147,
+      "n_idiom_not_removed": 9,
+      "diversity_entropy": 5.968,
+      "diversity_variety": 421,
+      "diversity_balance": 0.988
+    },
+    "FA": {
+      "masked_bertscore": 65.1,
+      "n_sentences": 104,
+      "n_idiom_not_removed": 21,
+      "diversity_entropy": 5.386,
+      "diversity_variety": 237,
+      "diversity_balance": 0.985
+    },
+    "FR": {
+      "masked_bertscore": 65.74,
+      "n_sentences": 95,
+      "n_idiom_not_removed": 19,
+      "diversity_entropy": 5.467,
+      "diversity_variety": 252,
+      "diversity_balance": 0.989
+    },
+    "HE": {
+      "masked_bertscore": 66.7,
+      "n_sentences": 141,
+      "n_idiom_not_removed": 24,
+      "diversity_entropy": 5.717,
+      "diversity_variety": 496,
+      "diversity_balance": 0.921
+    },
+    "JA": {
+      "masked_bertscore": 58.88,
+      "n_sentences": 128,
+      "n_idiom_not_removed": 38,
+      "diversity_entropy": 4.17,
+      "diversity_variety": 164,
+      "diversity_balance": 0.818
+    },
+    "KA": {
+      "masked_bertscore": 76.48,
+      "n_sentences": 150,
+      "n_idiom_not_removed": 11,
+      "diversity_entropy": 5.846,
+      "diversity_variety": 361,
+      "diversity_balance": 0.993
+    },
+    "LV": {
+      "masked_bertscore": 67.4,
+      "n_sentences": 142,
+      "n_idiom_not_removed": 28,
+      "diversity_entropy": 5.844,
+      "diversity_variety": 374,
+      "diversity_balance": 0.986
+    },
+    "PL": {
+      "masked_bertscore": 67.14,
+      "n_sentences": 79,
+      "n_idiom_not_removed": 12,
+      "diversity_entropy": 5.051,
+      "diversity_variety": 182,
+      "diversity_balance": 0.971
+    },
+    "PT": {
+      "masked_bertscore": 71.05,
+      "n_sentences": 148,
+      "n_idiom_not_removed": 22,
+      "diversity_entropy": 5.564,
+      "diversity_variety": 286,
+      "diversity_balance": 0.984
+    },
+    "RO": {
+      "masked_bertscore": 71.63,
+      "n_sentences": 137,
+      "n_idiom_not_removed": 21,
+      "diversity_entropy": 5.681,
+      "diversity_variety": 319,
+      "diversity_balance": 0.985
+    },
+    "SL": {
+      "masked_bertscore": 71.57,
+      "n_sentences": 128,
+      "n_idiom_not_removed": 23,
+      "diversity_entropy": 5.51,
+      "diversity_variety": 275,
+      "diversity_balance": 0.981
+    },
+    "SV": {
+      "masked_bertscore": 60.8,
+      "n_sentences": 66,
+      "n_idiom_not_removed": 20,
+      "diversity_entropy": 4.565,
+      "diversity_variety": 98,
+      "diversity_balance": 0.996
+    },
+    "UK": {
+      "masked_bertscore": 74.25,
+      "n_sentences": 136,
+      "n_idiom_not_removed": 22,
+      "diversity_entropy": 5.483,
+      "diversity_variety": 245,
+      "diversity_balance": 0.997
+    }
+  }
+}
