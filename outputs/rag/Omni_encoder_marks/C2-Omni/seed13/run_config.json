@@ -1,0 +1,17 @@
+{
+ "run": "C2-Omni",
+ "label": "3 ih + 3 sd, Omni",
+ "model": "Qwen/Qwen2.5-Omni-7B",
+ "examples": {
+  "ih": 3,
+  "sd": 3
+ },
+ "meaning": null,
+ "marks": "encoder",
+ "seed": 13,
+ "quantization": "none (float16)",
+ "backend": "vllm",
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3
+}
