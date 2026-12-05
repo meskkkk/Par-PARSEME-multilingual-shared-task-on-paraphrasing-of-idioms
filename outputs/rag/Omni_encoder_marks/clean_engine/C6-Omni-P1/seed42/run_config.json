@@ -1,0 +1,17 @@
+{
+ "run": "C6-Omni-P1",
+ "label": "C6 setup, Omni, clean engine, prompt P1",
+ "model": "Qwen/Qwen2.5-Omni-7B",
+ "examples": {
+  "ih": 3,
+  "sd": 3
+ },
+ "meaning": "input",
+ "marks": "encoder",
+ "seed": 42,
+ "quantization": "none (float16)",
+ "backend": "vllm",
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3
+}
