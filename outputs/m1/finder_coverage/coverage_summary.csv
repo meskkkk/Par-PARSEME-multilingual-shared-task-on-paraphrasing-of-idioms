@@ -1,0 +1,10 @@
+﻿finder,k,right@k %,exact@k %,union: wrong phrase %,union: too long %,union: extra words (mean),union: projected score (estimate)
+K1_sampled,1,55.4,25.8,42.4,19.7,1.84,43.8
+K1_sampled,2,60.5,28.4,37.4,28.0,2.34,45.7
+K1_sampled,3,61.3,29.1,36.5,28.9,2.43,46.2
+K2_ask_again,1,55.8,25.8,42.4,20.0,1.86,44.0
+K2_ask_again,2,72.0,29.9,26.2,60.2,4.22,46.9
+K2_ask_again,3,76.1,31.9,22.0,65.0,5.1,49.2
+K3_union_files,1,56.3,26.2,42.5,20.2,1.87,44.3
+K3_union_files,2,65.3,33.2,33.5,39.9,2.83,46.5
+K3_union_files,3,66.1,33.9,32.8,40.7,2.94,46.9

@@ -1,0 +1,52 @@
+[
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Σας ευχαριστώ » του απαντώ ψυχρά και πηγαίνω σ την πόρτα , γιατί [[είμαι ένα βήμα]] από το να χάσω την ψυχραιμία μου."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Τόσα χρόνια [[έκλαιγες τη μοίρα σου]] »."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Μας κατηγορούν ότι μοιράζουμε τα αγκυροβόλα με μίζες , ότι τα δίνουμε σ τους ημέτερους και ό,τι [[βάλει ο νους]] σας."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Από αυτό το σημείο επικρατεί η σιωπή της βουλιμίας, γιατί [[πέφτουμε]] όλοι [[με τα μούτρα]] σ το φαγητό."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η πρώτη σημείωση είναι από τις 14/5 , μια μέρα μετά τη [[συνέντευξη τύπου]] με τον υπουργό Εμπορικής Ναυτιλίας."
+  }
+ ]
+]

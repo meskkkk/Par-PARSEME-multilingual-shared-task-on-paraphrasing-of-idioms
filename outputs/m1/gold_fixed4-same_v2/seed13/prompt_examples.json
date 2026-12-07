@@ -1,0 +1,212 @@
+[
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Δύο debates ζήτησε το κόμμα της [[αξιωματικής αντιπολίτευσης]] με την Πειραιώς, σύμφωνα με πληροφορίες της Κουμουνδούρου, να αρνείται τη διεξαγωγή τους."
+  },
+  {
+   "role": "assistant",
+   "content": "Δύο debates ζήτησε το δεύτερο σε κοινοβουλευτική δύναμη πολιτικό κόμμα , με την Πειραιώς, σύμφωνα με πληροφορίες της Κουμουνδούρου, να αρνείται τη διεξαγωγή τους."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Ξέρω πόσο δύσκολα [[τα βγάζουν πέρα]] με τον ξερό μισθό του Φάνη."
+  },
+  {
+   "role": "assistant",
+   "content": "Ξέρω πόσο δύσκολα καταφέρνουν να περνάνε με τον ξερό μισθό του Φάνη."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Ήδη, τα σενάρια που εξετάζει η κυβέρνηση είναι πολλά, με τα σενάρια μια βουλεύτρια να παντρευτεί κάποιον Βαρβιτσιώτη ή κάποιος βουλευτής να αλλάξει το επώνυμό του να έχουν [[πέσει στο τραπέζι]]."
+  },
+  {
+   "role": "assistant",
+   "content": "Ήδη, τα σενάρια που εξετάζει η κυβέρνηση είναι πολλά, με τα σενάρια μια βουλεύτρια να παντρευτεί κάποιον Βαρβιτσιώτη ή κάποιος βουλευτής να αλλάξει το επώνυμό του να έχουν προταθεί."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Την επόμενη χρονιά, ένα κοριτσάκι με [[ειδικές ανάγκες]] εντάχθηκε στην οικογένειά τους."
+  },
+  {
+   "role": "assistant",
+   "content": "Την επόμενη χρονιά, ένα κοριτσάκι με αναπηρία εντάχθηκε στην οικογένειά τους."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Σας ευχαριστώ » του απαντώ ψυχρά και πηγαίνω σ την πόρτα , γιατί [[είμαι ένα βήμα]] από το να χάσω την ψυχραιμία μου."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η Μαρίνα Σάττι βρίσκεται στο Μάλμε και μας [[δίνει μια πρώτη γεύση]] από τις πρώτες της ώρες εκεί."
+  },
+  {
+   "role": "assistant",
+   "content": "Η Μαρίνα Σάττι βρίσκεται στο Μάλμε και μας παρέχει μια πρώτη εικόνα από τις πρώτες της ώρες εκεί."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Αν είχε γυναίκα ή οικογένεια , τώρα θα ήταν εδώ και θα [[τραβούσαν τα μαλλιά τους]] »."
+  },
+  {
+   "role": "assistant",
+   "content": "« Αν είχε γυναίκα ή οικογένεια , τώρα θα ήταν εδώ και θα ήταν θυμωμένοι »."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η κατάσταση «στρεσάριζε ακόμη και τους ίδιους τους κρατούμενους», δήλωσε η Carla Contreras Sandoval, [[κοινωνική λειτουργός]] της φυλακής με δύο τατουάζ γάτας."
+  },
+  {
+   "role": "assistant",
+   "content": "Η κατάσταση «στρεσάριζε ακόμη και τους ίδιους τους κρατούμενους», δήλωσε η Carla Contreras Sandoval, υπάλληλος κοινωνικής πρόνοιας της φυλακής με δύο τατουάζ γάτας."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Ο σκύλος στο κατώφλι της [[τρίτης ηλικίας]] - Τι πρέπει να γνωρίζουμε."
+  },
+  {
+   "role": "assistant",
+   "content": "Ο σκύλος στο κατώφλι των γηρατειών - Τι πρέπει να γνωρίζουμε."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Τόσα χρόνια [[έκλαιγες τη μοίρα σου]] »."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Μπορώ να κινητοποιήσω το μηχανισμό της αστυνομίας , αλλά φοβάμαι ότι θα [[μας πάρει]] μέρες."
+  },
+  {
+   "role": "assistant",
+   "content": "Μπορώ να κινητοποιήσω το μηχανισμό της αστυνομίας , αλλά φοβάμαι ότι θα διαρκέσει μέρες."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Σφαγή [[μεγάλης κλίμακας]] στην Ελ Φάσερ φοβούνται οι ΗΠΑ."
+  },
+  {
+   "role": "assistant",
+   "content": "Σφαγή μεγάλης έκτασης στην Ελ Φάσερ φοβούνται οι ΗΠΑ."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Ποτέ δεν είχε κατεβεί σε μεγάλη διοργάνωση χωρίς να έχει τον Γιαννάκη στην [[πρώτη γραμμή]]."
+  },
+  {
+   "role": "assistant",
+   "content": "Ποτέ δεν είχε κατεβεί σε μεγάλη διοργάνωση χωρίς να έχει τον Γιαννάκη σε θέση πρωταγωνιστική."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η εύκολη απάντηση είναι ότι δεν ξέρει τίποτα , απλώς [[ρίχνει σπόντες]] σ το διαδίκτυο , γιατί ξέρει ότι πιάνουν."
+  },
+  {
+   "role": "assistant",
+   "content": "Η εύκολη απάντηση είναι ότι δεν ξέρει τίποτα , απλώς μιλάει με υπαινιγμούς σ το διαδίκτυο , γιατί ξέρει ότι πιάνουν."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Μας κατηγορούν ότι μοιράζουμε τα αγκυροβόλα με μίζες , ότι τα δίνουμε σ τους ημέτερους και ό,τι [[βάλει ο νους]] σας."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Μετά , γυρίζει σ τον Φάνη και του [[πετάει]] τη [[σπόντα]] της."
+  },
+  {
+   "role": "assistant",
+   "content": "Μετά , γυρίζει σ τον Φάνη και του μιλάει με υπονοούμενα."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: [[Πυρ ομαδόν]] από τα κόμματα στη Βουλή για την τροπολογία που ανοίγει το ΕΣΥ σε ιδιώτες."
+  },
+  {
+   "role": "assistant",
+   "content": "Συντονισμένη επίθεση από τα κόμματα σ τη Βουλή για την τροπολογία που ανοίγει το ΕΣΥ σε ιδιώτες."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Αυτόματη συμπλήρωση Ε9 σε δωρεές και [[γονικές παροχές]] ακινήτων (3ο τρίμηνο)."
+  },
+  {
+   "role": "assistant",
+   "content": "Αυτόματη συμπλήρωση Ε9 σε δωρεές και κληρονομικές δωρεές ακινήτων γονιών (3ο τρίμηνο)."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Ο Γιώργος Παλυβός έχει δημιουργήσει μια από τις πλέον σημαντικές και δυναμικές οινοποιίες της Νεμέας, με [[αιχμή]] φυσικά [[του δόρατος]] την ποικιλία Αγιωργίτικο."
+  },
+  {
+   "role": "assistant",
+   "content": "Ο Γιώργος Παλυβός έχει δημιουργήσει μια από τις πλέον σημαντικές και δυναμικές οινοποιίες της Νεμέας, με πιο χαρακτηριστική φυσικά την ποικιλία Αγιωργίτικο."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Από αυτό το σημείο επικρατεί η σιωπή της βουλιμίας, γιατί [[πέφτουμε]] όλοι [[με τα μούτρα]] σ το φαγητό."
+  }
+ ],
+ [
+  {
+   "role": "system",
+   "content": "You remove idioms from Greek sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in Greek. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η Ακρόπολη δεν είναι Λας Βέγκας, τόνισε ο [[εκπρόσωπος Τύπου]] της Νέας Αριστεράς Νάσος Ηλιόπουλος."
+  },
+  {
+   "role": "assistant",
+   "content": "Η Ακρόπολη δεν είναι Λας Βέγκας, τόνισε ο υπεύθυνος επικοινωνίας της Νέας Αριστεράς Νάσος Ηλιόπουλος."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: « Μπαμπά , [[έλα σ τα συγκαλά σου]] »."
+  },
+  {
+   "role": "assistant",
+   "content": "« Μπαμπά , λογικέψου »."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Μάλιστα, κατέληξε, λέγοντας ότι μελετάται το ενδεχόμενο η Αυτοδιοίκηση να [[έχει ρόλο]] και υπογραφή στη χορήγηση επιδοτήσεων αυτών των κτηνοτρόφων που συνεχίζουν να μην επιτηρούν τα ζώα τους."
+  },
+  {
+   "role": "assistant",
+   "content": "Μάλιστα, κατέληξε, λέγοντας ότι μελετάται το ενδεχόμενο η Αυτοδιοίκηση να συμμετέχει ενεργά και να έχει υπογραφή σ τη χορήγηση επιδοτήσεων αυτών των κτηνοτρόφων που συνεχίζουν να μην επιτηρούν τα ζώα τους."
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Με τι καιρό θα [[κάνει ποδαρικό]] το 2025"
+  },
+  {
+   "role": "assistant",
+   "content": "Με τι καιρό θα μπει το 2025"
+  },
+  {
+   "role": "user",
+   "content": "Greek sentence: Η πρώτη σημείωση είναι από τις 14/5 , μια μέρα μετά τη [[συνέντευξη τύπου]] με τον υπουργό Εμπορικής Ναυτιλίας."
+  }
+ ]
+]

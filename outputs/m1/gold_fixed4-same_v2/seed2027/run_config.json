@@ -1,0 +1,35 @@
+{
+  "RUN_NAME": "gold_fixed4-same_v2",
+  "N_EXAMPLES": 4,
+  "EXAMPLES_LANGUAGE": "same",
+  "PROMPT_VERSION": "v2",
+  "SEED": 2027,
+  "USE_GOLD_IDIOM": true,
+  "MODEL_NAME": "Qwen/Qwen3-8B-AWQ",
+  "TEMPERATURE": 0.2,
+  "RETRY_TEMPERATURE": 0.5,
+  "TOP_P": 0.9,
+  "MAX_NEW_TOKENS": 200,
+  "MAX_TRIES": 3,
+  "EXAMPLE_POOL_SIZE": 8,
+  "EXAMPLE_SELECTION_SEED": 13,
+  "MAX_EXAMPLE_CHARS": 250,
+  "DEV_FOLDS": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "LIMIT_PER_FOLD": null,
+  "examples_file": "/kaggle/working/outputs/m1/fixed_examples/fixed_examples_same_sel13.json",
+  "finder_file": null,
+  "prompt": {
+    "system_marked": "You remove idioms from {lang} sentences. The sentence contains one idiom, marked with [[ ]]. Treat the marked words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in {lang}. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations.",
+    "system_unmarked": "You remove idioms from {lang} sentences. The sentence contains one idiom (a group of words whose meaning is not the sum of its words). Treat the idiom's words as an idiom even if they look like an ordinary phrase, a fixed term or a name (for example \"Ministry of Health\" or \"take place\"): they must never be copied unchanged. If no single word fits, describe their meaning in a few plain words. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in {lang}. Answer with one sentence only: the rewritten sentence, without quotes, labels or explanations.",
+    "user": "{lang} sentence: {sentence}",
+    "retry": "Your sentence still contains the idiom \"{idiom}\". Rewrite it again: replace only the idiom with different, literal words and copy the rest of the sentence word for word. Answer with the sentence only.",
+    "retry_unmarked": "Your sentence still contains the idiom. Rewrite it again: replace only the idiom with different, literal words and copy the rest of the sentence word for word. Answer with the sentence only."
+  },
+  "made_by": "seeds notebook"
+}
