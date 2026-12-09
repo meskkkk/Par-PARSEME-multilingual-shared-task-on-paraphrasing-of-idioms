@@ -1,0 +1,38 @@
+digraph G {
+  rankdir=TB; splines=spline; nodesep=0.3; ranksep=0.45; newrank=true; pad=0.2;
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, fillcolor="#FFFFFF", color="#5B6B7F", penwidth=1.2];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#5B6B7F"];
+
+  subgraph cluster_clients { label="Customers"; fontname="DejaVu Sans"; fontsize=12; style="rounded,dashed"; color="#9AA5B1";
+    web [label="Web app / browser\nextension (learners)"];
+    api [label="API customers\n(MT and localisation\nteams)"];
+  }
+  edge_lb [label="Front door\nTLS, WAF, global LB\n(production)", style="rounded,filled,dashed", fillcolor="#EEF3F8"];
+
+  subgraph cluster_env { label="Azure Container Apps environment (zone-redundant in production)"; fontname="DejaVu Sans"; fontsize=12;
+    style="rounded"; color="#2F5496"; penwidth=1.5;
+    ingress [label="Managed ingress\nload balancer +\nHTTP autoscaler\n(1 to N replicas)", fillcolor="#D9E2F3"];
+    subgraph cluster_rep { label="API replica (FastAPI, 2 vCPU, 4 GiB) x N"; fontname="DejaVu Sans"; fontsize=11; style="rounded,filled"; fillcolor="#F7F9FC"; color="#2F5496";
+      auth [label="API key + rate limit\ninput limits"];
+      cache [label="LRU cache"];
+      model [label="MODEL 3\nfilter + scorer\n(int8 ONNX, CPU,\nmicro-batching)", fillcolor="#FFF2CC", color="#BF9000", penwidth=2];
+      fb [label="Fallback\nfilter-first answer /\nstored answer", fillcolor="#FCE4D6"];
+      jobs [label="Job queue\n(slow requests)"];
+    }
+    worker [label="Batch worker\n(queue-scaled,\nproduction)", style="rounded,filled,dashed", fillcolor="#EEF3F8"];
+  }
+  gen [label="Generator LLM\n(OpenAI-compatible API;\nself-hosted GPU at scale)", fillcolor="#E2F0D9"];
+  store [label="Answer store\n(file in image now;\nCosmos DB in production)", shape=cylinder, fillcolor="#EDEDED"];
+  queue [label="Storage Queue\n(production)", shape=cylinder, style="filled,dashed", fillcolor="#EEF3F8"];
+  mon [label="Azure Monitor +\nLog Analytics\nalerts, budget", fillcolor="#EDEDED"];
+  sec [label="Secrets\n(Container Apps secrets;\nKey Vault in production)", fillcolor="#EDEDED"];
+  ci [label="GitHub Actions ->\nGitHub Container\nRegistry (image)", fillcolor="#EDEDED"];
+
+  web -> edge_lb; api -> edge_lb; edge_lb -> ingress [label="HTTPS"];
+  ingress -> auth [label="health-checked\nreplicas only"];
+  auth -> cache -> model; model -> fb [label="down / slow /\ncircuit open", color="#C55A11", fontcolor="#C55A11"];
+  auth -> jobs [label="documents"]; jobs -> queue [style=dashed]; queue -> worker [style=dashed];
+  cache -> gen [xlabel="candidates\n(timeout, retries)"]; gen -> model [xlabel="4 to 34\ncandidates"];
+  fb -> store [label="known\nsentence"]; model -> store [style=dotted, arrowhead=none];
+  model -> mon [style=dotted, label="metrics, logs"]; sec -> auth [style=dotted]; ci -> ingress [style=dotted, label="new revision\n(zero downtime)"];
+}
