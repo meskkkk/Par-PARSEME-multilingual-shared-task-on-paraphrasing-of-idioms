@@ -1,0 +1,54 @@
+# Builds the PlainIdiom API image (bonus/service) for free on GitHub Actions and pushes it to GitHub Container Registry.
+# Railway, Render or Azure then run the image. Building on GitHub is free and needs no cloud build service.
+name: bonus-image
+
+on:
+  workflow_dispatch:
+    inputs:
+      model_release:
+        description: "GitHub release tag that holds scorer_int8.onnx and tokenizer.json"
+        default: "scorer-v1"
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the model files from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ inputs.model_release }}" --repo "${{ github.repository }}" \
+            --pattern scorer_int8.onnx --pattern tokenizer.json --dir bonus/service/model
+          ls -la bonus/service/model
+
+      - name: Image name (lower case)
+        run: echo "IMAGE=ghcr.io/$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')/plainidiom" >> $GITHUB_ENV
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@v6
+        with:
+          context: bonus/service
+          push: true
+          tags: |
+            ${{ env.IMAGE }}:latest
+            ${{ env.IMAGE }}:${{ github.sha }}
+
+      - name: Smoke test the image
+        run: |
+          docker run -d -p 8000:8000 --name t ${{ env.IMAGE }}:latest
+          for i in $(seq 1 60); do curl -sf localhost:8000/readyz && break; sleep 2; done
+          curl -s localhost:8000/readyz
+          curl -s -X POST localhost:8000/v1/select -H 'content-type: application/json' \
+            -d '{"marked":"He [[kicked the bucket]] last year.","lang":"EN","candidates":["He kicked the bucket last year.","He died last year."]}'
+          docker logs t | tail -20
