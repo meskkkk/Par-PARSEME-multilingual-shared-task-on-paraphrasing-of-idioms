@@ -1,0 +1,78 @@
+{
+ "candidates": "/kaggle/input/datasets/basmalamoatazz/m3-candidates/m3-candidates/c6_n16_T0.8/seed42",
+ "scorers": {
+  "v4": "/kaggle/input/notebooks/basmalamoatazz/m3-nb1-scorer-human-ratings/outputs/m3/scorer/scorer_human_marks_v4/seed13"
+ },
+ "pool_sizes": [
+  4,
+  8,
+  16
+ ],
+ "official_K": 16,
+ "rules": [
+  "C6",
+  "filter_first",
+  "filter_closest",
+  "filter_mbr",
+  "filter_scorer_v4",
+  "filter_scorer_v4_noclean",
+  "scorer_v4",
+  "oracle"
+ ],
+ "seed": 42,
+ "pools": {
+  "qwen": [],
+  "qwen+omni": [
+   "omni13",
+   "omni42",
+   "omni2027"
+  ],
+  "qwen+omni+seeds": [
+   "omni13",
+   "omni42",
+   "omni2027",
+   "qwen13",
+   "qwen2027"
+  ],
+  "omni16": [],
+  "qwen+omni16": []
+ },
+ "extra_scores": {
+  "omni13": 66.82,
+  "omni42": 67.3,
+  "omni2027": 65.95,
+  "qwen13": 69.55,
+  "qwen2027": 69.52
+ },
+ "fast_check_C6": {
+  "here": 69.33,
+  "official": 69.33
+ },
+ "official": {
+  "C6": 69.33,
+  "filter_first": 70.75,
+  "filter_closest": 70.18,
+  "filter_mbr": 70.71,
+  "filter_scorer_v4": 71.31,
+  "filter_scorer_v4_noclean": 71.28,
+  "scorer_v4": 70.12,
+  "oracle": 73.11,
+  "qwen+omni | filter_first": 72.34,
+  "qwen+omni | filter_mbr": 72.32,
+  "qwen+omni | filter_scorer_v4": 73.67,
+  "qwen+omni | oracle": 77.92,
+  "qwen+omni+seeds | filter_first": 72.34,
+  "qwen+omni+seeds | filter_mbr": 72.33,
+  "qwen+omni+seeds | filter_scorer_v4": 73.72,
+  "qwen+omni+seeds | oracle": 78.0,
+  "omni16 | filter_first": 72.46,
+  "omni16 | filter_mbr": 71.52,
+  "omni16 | filter_scorer_v4": 73.41,
+  "omni16 | oracle": 80.92,
+  "qwen+omni16 | filter_first": 72.65,
+  "qwen+omni16 | filter_mbr": 72.34,
+  "qwen+omni16 | filter_scorer_v4": 74.29,
+  "qwen+omni16 | oracle": 83.46
+ },
+ "git_commit": "0fc2170304faa27690cbbe2c64e90ea870eb9756"
+}

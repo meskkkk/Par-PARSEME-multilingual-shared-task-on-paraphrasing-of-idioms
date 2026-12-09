@@ -1,0 +1,12 @@
+{
+ "seeds": [
+  13,
+  42,
+  2027
+ ],
+ "best_system": "qwen+omni16 | filter_scorer_v4",
+ "best_official": "74.40 \u00b1 0.27",
+ "best_mean": 74.4,
+ "vs_C6": 4.94,
+ "vs_baseline": 3.71
+}

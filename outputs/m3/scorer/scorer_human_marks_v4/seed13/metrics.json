@@ -1,0 +1,35 @@
+{
+  "run": "scorer_human_marks_v4",
+  "seed": 13,
+  "target": "Total_baseline-gpt-oss-120b / 12",
+  "idiom_check": "official evaluate.py",
+  "n_rewrites": 1506,
+  "spearman": {
+    "n": 1506,
+    "scorer": 0.5517,
+    "similarity to source": -0.1259,
+    "length ratio": -0.0342,
+    "idiom removed": 0.5112
+  },
+  "scorer_pearson": 0.5571,
+  "scorer_mae": 0.263,
+  "scorer_prediction_std": 0.3166,
+  "pick_view": {
+    "all rewrites": {
+      "n": 1506,
+      "scorer": 0.5517,
+      "similarity to source": -0.1259,
+      "length ratio": -0.0342,
+      "idiom removed": 0.5112,
+      "filter, then scorer": 0.6354,
+      "filter, then similarity": 0.3397
+    },
+    "only rewrites with the idiom removed": {
+      "n": 1208,
+      "scorer": 0.4577,
+      "similarity to source": -0.0142,
+      "length ratio": 0.0145,
+      "idiom removed": NaN
+    }
+  }
+}

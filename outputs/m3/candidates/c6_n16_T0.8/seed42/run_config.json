@@ -1,0 +1,15 @@
+{
+ "run": "c6_n16_T0.8",
+ "seed": 42,
+ "model": "Qwen/Qwen3-8B-AWQ",
+ "prompt": "C6 (v2 + 3 ih + 3 sd + input meaning + encoder marks)",
+ "N_SAMPLES": 16,
+ "SAMPLE_TEMPERATURE": 0.8,
+ "SAMPLE_TOP_P": 0.95,
+ "MAX_NEW_TOKENS": 200,
+ "candidate_0": "C6 seed 42 from outputs/rag/C_finder_marks/C6/seed42",
+ "C6_score": 69.33,
+ "finder": "dev_ENC_xlmr-base.json",
+ "git_commit": "0fc2170304faa27690cbbe2c64e90ea870eb9756",
+ "hours": 3.06
+}

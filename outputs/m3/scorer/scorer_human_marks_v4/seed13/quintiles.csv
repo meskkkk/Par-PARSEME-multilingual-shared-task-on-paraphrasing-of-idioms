@@ -1,0 +1,6 @@
+scorer_quintile,count,mean
+lowest 20%,302,0.128
+2,301,0.266
+3,301,0.472
+4,301,0.605
+highest 20%,301,0.7

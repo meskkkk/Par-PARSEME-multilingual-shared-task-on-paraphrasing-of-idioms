@@ -1,0 +1,49 @@
+{
+ "seeds": [
+  13,
+  42,
+  2027
+ ],
+ "sentences": 1601,
+ "macro": {
+  "C6": 69.47,
+  "qwen | Model 3": 71.43,
+  "qwen+omni | Model 3": 73.58,
+  "omni16 | Model 3": 73.45,
+  "Model 3 (final)": 74.39,
+  "qwen+omni16 | filter_first": 72.48,
+  "qwen+omni16 | MBR": 72.16,
+  "oracle (gold)": 83.22
+ },
+ "vs_C6_pct": {
+  "same": 44.7,
+  "worse": 28.8,
+  "better": 26.4
+ },
+ "picked_C6_text_pct": 25.7,
+ "pick_source_pct": {
+  "omni sample": 51.4,
+  "qwen C6": 25.7,
+  "qwen sample": 11.6,
+  "omni C6": 11.2
+ },
+ "idiom_left_per_seed": {
+  "C6": 398.0,
+  "Model 3": 248.3,
+  "oracle": 174.0
+ },
+ "idiom_left_causes_pct": {
+  "no candidate removed it": 70.1,
+  "wrong marks": 29.9
+ },
+ "marks_right_pct": 51.5,
+ "score_marks_right_vs_wrong": [
+  90.2,
+  59.2
+ ],
+ "found_best_pct": 36.5,
+ "langs_hurt_by_omni_samples": [
+  "PL",
+  "FR"
+ ]
+}

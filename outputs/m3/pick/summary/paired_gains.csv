@@ -1,0 +1,12 @@
+system,vs,gain per seed,mean gain,seeds with a gain
+filter_scorer_v4,C6,"+1.91, +1.98, +1.99",1.96,3/3
+filter_scorer_v4,filter_first,"+0.77, +0.56, +0.66",0.66,3/3
+filter_scorer_v4,filter_mbr,"+0.78, +0.60, +0.45",0.61,3/3
+filter_scorer_v4,filter_closest,"+1.43, +1.13, +0.83",1.13,3/3
+filter_scorer_v4,filter_scorer_v4_noclean,"+0.05, +0.03, +0.11",0.06,3/3
+qwen+omni | filter_scorer_v4,filter_scorer_v4,"+2.14, +2.36, +1.94",2.15,3/3
+qwen+omni16 | filter_scorer_v4,filter_scorer_v4,"+2.75, +2.98, +3.20",2.98,3/3
+qwen+omni16 | filter_scorer_v4,qwen+omni | filter_scorer_v4,"+0.61, +0.62, +1.26",0.83,3/3
+qwen+omni16 | filter_scorer_v4,qwen+omni16 | filter_mbr,"+2.25, +1.95, +2.67",2.29,3/3
+qwen+omni16 | filter_scorer_v4,qwen+omni16 | filter_first,"+1.86, +1.64, +2.26",1.92,3/3
+qwen+omni16 | filter_scorer_v4,omni16 | filter_scorer_v4,"+1.00, +0.88, +0.98",0.95,3/3

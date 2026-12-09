@@ -1,0 +1,27 @@
+{
+ "run": "omniP1_n16_T0.8",
+ "seed": 13,
+ "model": "Qwen/Qwen2.5-Omni-7B",
+ "engine": {
+  "dtype": "float16",
+  "tensor_parallel_size": 2,
+  "gpu_memory_utilization": 0.7,
+  "limit_mm_per_prompt": {
+   "image": 0,
+   "video": 0,
+   "audio": 0
+  },
+  "disable_custom_all_reduce": true,
+  "enforce_eager": true
+ },
+ "prompt": "C6-Omni-P1 (v2 + P1 + 3 ih + 3 sd + Omni input meaning + encoder marks)",
+ "N_SAMPLES": 16,
+ "SAMPLE_TEMPERATURE": 0.8,
+ "SAMPLE_TOP_P": 0.95,
+ "MAX_NEW_TOKENS": 200,
+ "candidate_0": "C6-Omni-P1 seed 13 from outputs/rag/Omni_encoder_marks/clean_engine/C6-Omni-P1/seed13",
+ "C6_score": 66.82,
+ "finder": "dev_ENC_xlmr-base.json",
+ "git_commit": "0fc2170304faa27690cbbe2c64e90ea870eb9756",
+ "hours": 1.44
+}
