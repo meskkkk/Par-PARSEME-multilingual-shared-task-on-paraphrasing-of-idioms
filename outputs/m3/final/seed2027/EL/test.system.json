@@ -1,0 +1,590 @@
+[
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5235",
+    "prediction": "« Σας ευχαριστώ » του απαντώ ψυχρά και πηγαίνω στην πόρτα , γιατί είμαι ένα βήμα από το να πεθάνω."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3604",
+    "prediction": "Δεν υπάρχει καμία αμφιβολία ότι αυτά τα περί φίλου που καταστράφηκαν από τη φωτιά του πλοίου είναι αποσπασμένα για το κουκούλωμα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2074",
+    "prediction": "Συνεχίζουμε."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 1619",
+    "prediction": "Καθώς κατεβαίνω με το ασανσέρ , σκέφτομαι ότι μοιάζω μ' εκείνους τους μαθητές που σκίζουν σ τα μαθηματικά , αλλά κόβονται στην επίδοση."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2092",
+    "prediction": "Αν σε τρεις μήνες δεν προχωρήσουμε, θα φύγουμε."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5585",
+    "prediction": "Γι ' αυτό να μην αποκαλύψεις τα συναισθήματα σου , γιατί φοβάμαι πως ούτε εγώ θα μπορώ να σε βοηθήσω."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5927",
+    "prediction": "Και να τα διατυπώσουμε."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5800",
+    "prediction": "Κάτι προσπάθησε να μου εξηγήσει για πλωτές δεξαμενές και μονάδες επισκευής πλοίων , αλλά εγώ έχω άσυλληγη γνώση για αυτά."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5920",
+    "prediction": "« Μπορείς να μου βρεις σε ποιον ανήκει ένα φορτηγό με τον αριθμό καταχώρησης ΙΚΙ 5522 ; »"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4317",
+    "prediction": "Το επιχείρημα του Σωτηρόπουλου για την ασφάλεια σχετιζόταν με το πλοίο του Χαρδάκου , που βούλιαξε σ την Ταϊλάνδη."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5267",
+    "prediction": "εγκληματίζεται"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5797",
+    "prediction": "Έμαθα όμως κάτι άλλο , που μπορεί να δώσει πρόβλημα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3325",
+    "prediction": "Δίπλα σ' αυτά , η Αδριανή εμφάνισε και τέσσερα κομμάτια κολοκυθόπιτα , που τα κρατάει πάντα στην κατάψυξη για προσωπική χρήση."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4714",
+    "prediction": "Μόνο που αυτό μπορεί να του σταμάτησε τη ζωή."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2500",
+    "prediction": "Αυτή τη φορά η μπάλα μας έκλεισε."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 77",
+    "prediction": "Η Ακρόπολη δεν είναι Λας Βέγκας, τόνισε ο ιστορικός της Νέας Αριστεράς Νάσος Ηλιόπουλος."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 109",
+    "prediction": "Πώς θα επιλέξεις την ιδανική για την επιδερμίδα σου."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 123",
+    "prediction": "Μια Ευρώπη σε κρίση προσπαθεί να ενισχύσει την Ακροδεξιά."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 281",
+    "prediction": "Γαλλία: Σε αναμονή η χώρα – Ανοίγει ο Μακρόν δρόμο για πρόωρες εκλογές;"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 183",
+    "prediction": "Ποτέ στο πρόσφατο παρελθόν δεν είχε παίξει χωρίς να νιώθει τα πόδια της καλυμμένα από τον ιστό της \"αράχνης\" (Φασούλας)."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 184",
+    "prediction": "Ποτέ δεν είχε κατεβεί σε μεγάλη διοργάνωση χωρίς να έχει τον Γιαννάκη ως αρχηγό."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 276",
+    "prediction": "Μετά την επιτυχημένη πρώτη συζήτηση, που ασχολήθηκε με ζητήματα «Αναπηρίας και Προσβασιμότητας», τα Slams by SNFCC Youth Council επιστρέφουν την Πέμπτη 4 Φεβρουαρίου στις 17.00 στον Πύργο Βιβλίων, με θέμα την Τεχνητή Νοημοσύνη ή αλλιώς AI (Artificial Intelligence)."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 278",
+    "prediction": "τη σημασία του μέσου στον χώρο του πολιτισμού"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 300",
+    "prediction": "Αυτόματη συμπλήρωση Ε9 σε δωρεές και επιδόματα ακινήτων (3ο τρίμηνο)."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 306",
+    "prediction": "Δεν αντιλαμβάνεται ότι μπορούν να κάνουν κάτι από πατριωτισμό."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 318",
+    "prediction": "Ο Όσιος Γεώργιος"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 322",
+    "prediction": "Αρχές που έκαναν συνεργασία, όπως φαίνεται από τους τραπεζικούς λογαριασμούς στους οποίους μπορούσαν ανώνυμα να κατατεθούν χρήματα."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 450",
+    "prediction": "Τον βλέπω όταν πηγαίνω στο περιοδικό για δουλειά (και μόνον τότε πηγαίνω, δεν είναι καφενείο εκεί ούτε ψυχιάτρου κλίνη), εκείνος πίσω απ' τη γυάλα βρίσκεται στα χαρτιά βουτηγμένος, κρατά τ' ακουστικό και μιλά κοιτώντας την Ακρόπολη έξω, he has a"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 472",
+    "prediction": "Φευγή"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4218",
+    "prediction": "« Τόσα χρόνια περιμένεις να σου ανοίξει η τύχη »."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2272",
+    "prediction": "Δεν του είναι συνειδητό ότι μπορούν να κάνουν κάτι από πατριωτισμό."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 966",
+    "prediction": "Μετά τους εναγκαλισμούς και τις διαχύσεις , αναλαμβανόμαστε κι εμείς τη θέση μας στο τραπέζι."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4180",
+    "prediction": "Ξέρω πόσο δύσκολα καταφέρνει ο Φάνης να ζει με τον ξερό μισθό του."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 691",
+    "prediction": "« Κανένας δεν έχει αναμειχθεί » μου ανακοινώνει."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5494",
+    "prediction": "Δεν πρέπει να τα λέμε με ακραίο τόνο."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5009",
+    "prediction": "« Το βήμα της Αδριανής εξαπλώθηκε» ."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 398",
+    "prediction": "Βλέπετε , αυτοί που έχουν σκάφη αναψυχής είναι όλοι εύποροι και έχουν πολλά χρήματα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2133",
+    "prediction": "« Αν οι τράπεζες των Νήσων Καϊμάν θέλουν να έρθουν στην Ελλάδα , πάρτε την έγκρισή μου. »"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3628",
+    "prediction": "Αντί να σκεφτώ πόσο πιο άνετα μπορούμε να ζήσουμε με την Αδριανή χάρη σ τις νυν και σ τις μελλοντικές αυξήσεις , εκτελώ το πράγμα μου με τη δολοφονία του Χαρδάκου."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2411",
+    "prediction": "Σ την αρχή το παίζουν με ευκαιρία , ότι δήθεν θέλουν να μάθουν από σένα , και σε λίγο σε καβαλάνε."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 1709",
+    "prediction": "Τους αφήνουμε να δουλέψουν με την ησυχία τους , χωρίς να τους βοηθάμε στη δουλειά μας , και κατεβαίνουμε σ τον πρώτο όροφο."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 860",
+    "prediction": "Ψάχνεις για κενά και βρίσκεις πλήρη."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 23",
+    "prediction": "60χρονη δικηγόρος από την Αργεντινή γίνεται «Μις Μπουένος Άιρες» και δημιουργεί ιστορίες."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 48",
+    "prediction": "Γάζα: Η Χαμάς εγκατέλειψε το Κάιρο και θα επιστρέψει με απάντηση στην πρόσφατη πρόταση για παράταση του πολέμου."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 70",
+    "prediction": "Συναγερμός για παράνομα τραπεζοκαθίσματα από τον δήμο Αθηναίων."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 93",
+    "prediction": "Η Σαντάλ Μουφ θεωρεί ότι η κλιματική αλλαγή δίνει ελπίδα για την προστασία του περιβάλλοντος."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 210",
+    "prediction": "Στην καλύτερη σελίδα της UEFA ο Ολυμπιακός!"
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 226",
+    "prediction": "Σφαγή αποτροπιαστικής δράσης στην Ελ Φάσερ φοβούνται οι ΗΠΑ."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 248",
+    "prediction": "Το πετρέλαιο και οι ρευματοκλοπές φρενάρουν τις μειώσεις."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 272",
+    "prediction": "Ρευματοκλοπές και άλλες απώλειες ενέργειας φρενάρουν τις μειώσεις στα τιμολόγια."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 287",
+    "prediction": "Το οδοιπορικό Χαρίτση σε πληγείσες περιοχές της Θεσσαλίας σε 4 λεπτά - «Ο Μητσοτάκης δεν περιμένει τι θα συμβεί»."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 315_split1",
+    "prediction": "Λέγεται πολύ καλός."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 49",
+    "prediction": "Η Πάμελα Άντερσον φωτογραφήθηκε για την καμπάνια του οίκου Proenza Schouler στο Instagram του οίκου μόδας. Απεικονίζει την 56χρονη σταρ που κάθεται σε μία μεταλλική καρέκλα, φορώντας ένα μαύρο παλτό και ένα σατέν φόρεμα με δίκτυ με τα μαλλιά της να είναι χτεν"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 146",
+    "prediction": "Επίσης συστήματα παρακολούθησης και ελέγχου σε διαδικασία προς τον έλεγχο και την πρόσληψη σε συστήματα διανομής και επεξεργασίας νερού."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 232",
+    "prediction": "Η κατάσταση δεν μπορεί να συνεχιστεί, πρέπει να ληφθούν άμεσα μέτρα γιατί εγκαταλείπονται οι περιοχές και ο κόσμος δεν θέλει να ασχοληθεί με τη γεωργία πια."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 239",
+    "prediction": "Δεν μπορεί να συνεχιστεί αυτή η κατάσταση, πρέπει να γίνουν αμέσως δράσεις."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 307",
+    "prediction": "Με την ψήφιση του νομοσχεδίου για τη φοροδιαφυγή έγινε σαφής η πρόθεση του ΥΠΕΘΟ και της ΑΑΔΕ να εισαγάγουν ηλεκτρονικές φορολογικές διαδικασίες και υποχρεώσεις για φυσικά και νομικά πρόσωπα, όχι μόνο προς διευκόλυνσή τους, αλλά και γιατ"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 371",
+    "prediction": "Την επόμενη χρονιά, ένα παιδί με προβλήματα υγείας εντάχθηκε στην οικογένειά τους."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 410",
+    "prediction": "Και όταν ήμουν φοιτητής ήμουν πολύ ενεργός και αναζητούμενος, γιατί ήθελα να είμαι φοιτητής και όχι παρουσιαστής."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 397",
+    "prediction": "Λαμβάνετε την ειδίκευσή σας."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3765",
+    "prediction": "« Αν είχε γυναίκα ή οικογένεια , τώρα θα ήταν εδώ και θα τον υποστηρίζαν »."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2000",
+    "prediction": "Προσπαθώ να του ειδοποιήσω τον Γκίκα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2246",
+    "prediction": "Γιατί αποφάσισαν λοιπόν , έτσι ξαφνικά , να επιστρέφουν σ τα ιδιώματα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 840",
+    "prediction": "Μετά σκύβει , βγάζει από μέσα ένα σακουλάκι με καπνό και το επιδεικνύει σε όλους μας."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4632",
+    "prediction": "Κάθομαι να απολαύσω το κρουασάν και τον καφέ μου , με τη βεβαιότητα ότι σήμερα τίποτα δε με κυνηγάει , όμως δεν με κυνηγάει τίποτα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 1304",
+    "prediction": "« Άσ' τον να κοιμηθεί όπως έστρωσε και μην ασχολείσαι » μου απαντάει και μου αφαιρεί την ελπίδα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 288",
+    "prediction": "Θα καταλάβουν όμως από τις ερωτήσεις μου ότι ψάχνω τα αίτια της δολοφονίας του στην πραγματικότητα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2039",
+    "prediction": "Μετά , γυρίζει σ τον Φάνη και του παραδίδει το θηλυκό του."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4049",
+    "prediction": "Πότε στεκόταν μπροστά σ το περίπτερο , άλλες φορές σταματούσε σ το πεζοδρόμιο και κοιτούσε γύρω , καμιά φορά μιλούσε σε ένα κινητό αρχαίων γενεών ."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 614",
+    "prediction": "Η πρόβλεψή μου είναι σωστή , γιατί μας χρειάζεται μία ώρα να φτάσουμε στα γραφεία του Λιμενικού Σώματος."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2629",
+    "prediction": "Η πείρα μου λέει πως , όταν κάποιοι κάνουν αποδεσμεύσεις , τα κίνητρά τους είνα συνήθως οικονομικά."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 5",
+    "prediction": "«Ο άντρας πέθανε και το σώμα του πήγε χαμένο» 30.04.2024 06:05."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 152",
+    "prediction": "τρίτης ηλικίας σκύλος"
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 201",
+    "prediction": "Πολύς συζητητικός διάλογος από τα κόμματα στη Βουλή για την τροπολογία που ανοίγει το ΕΣΥ σε ιδιώτες."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 249",
+    "prediction": "Στόχος = σκοπός"
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 303",
+    "prediction": "Λαλείν το σιγάν σημαίνει να λαλάς χωρίς να μιλάς κάτι."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 309",
+    "prediction": "Μπάιντεν: Έλαβε ένα σημαντικό βήμα υπέρ της προστασίας της φύσης και εναντίον του Τραμπ."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 310",
+    "prediction": "Ο Μπάιντεν έκανε ένα σημαντικό βήμα για το περιβάλλον και εναντίον του Τραμπ."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 312",
+    "prediction": "Μεγάλη η αστάθεια στον κύκλο της υγρασίας - Πλημμύρες και ξηρασία απειλούν τον πλανήτη."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 67",
+    "prediction": "Τατουάζ γάτας σημαίνει ότι έχουν κάτι στα πλάι τους που τους είναι σημαντικό."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 114",
+    "prediction": "έχει πεθάνει"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 333",
+    "prediction": "Ηταν μια απόφαση σημαντικής ισχύος για τα πολιτικά δικαιώματα στις ΗΠΑ."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 370",
+    "prediction": "Και οι δύο εργάζονται ως νοσοκόμες, η DeBoer σε μια μονάδα νεογνών και η Rowse σε μια μονάδα επιθεώρησης."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 373",
+    "prediction": "Σε περίπτωση προσωρινής ανάγκης, τα σχολεία και τα νοσοκομεία μπορούν να αντιμετωπίζουν τα τρία παιδιά σαν να είχαν μόνο έναν γονέα."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 399",
+    "prediction": "Τέταρτον και τέλος, οι υποθέσεις αυτού του Δικαστηρίου και οι παραδόσεις του Έθνους καθιστούν σαφές ότι ο γάμος είναι η βάση της κοινωνικής μας τάξης."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 421",
+    "prediction": "Την Κυριακή."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 425",
+    "prediction": "Το συνολικό δημιουργεί ένα παράξενο κλίμα και την κάνει να σκέφτεται αν θέλει να μείνει σε ένα σταθμό που δεν την ανατρέπει."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 426",
+    "prediction": "Πάντως, η εκπομπή της Μαρίας Μπακοδήμου είναι ευχαριστημένη σε τηλεθέαση με πολύ αγώνα και υπομονή."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 465",
+    "prediction": "Η κυβέρνηση εξετάζει πολλά σενάρια, όπως μια βουλεύτρια να παντρευτεί κάποιον Βαρβιτσιώτη ή κάποιος βουλευτής να αλλάξει το επώνυμό του, αλλά τα σενάρια αυτά έχουν διασπαρτεί."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5094",
+    "prediction": "Από αυτό το σημείο επικρατεί η σιωπή της βουλιμίας, γιατί όλοι κολλάμε στο φαγητό."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5037",
+    "prediction": "« Γιατί τα παθήματα μού μου βοηθούν να μάθω »."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3449",
+    "prediction": "Η εύκολη απάντηση είναι ότι δεν ξέρει τίποτα , απλώς καταγράφει στο διαδίκτυο στοιχεία γιατί ξέρει ότι πιάνουν."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2862",
+    "prediction": "Κάτι φαίνεται εδώ , και καλά θα κάνω να το ξεκαθαρίσω τώρα , πριν ο υπαρχηγός μετατρέψει την κωλοφαρδία μου σε ψυχρολουσία."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2837",
+    "prediction": "Κανείς δεν την αξιοποιεί , γιατί όλοι περιμένουμε σειρά , με το πιάτο στο χέρι."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 312",
+    "prediction": "Μπορώ επίσης να σας διαβεβαιώσω πως , αν προκύψει κάτι που θα μπορούσε να είναι χρήσιμο σ τις έρευνές σας , εμείς θα το κρατήσουμε αμέσως σε χειρότητα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5368",
+    "prediction": "« Μπαμπά , έλθε στα μετρητά σου. »"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 1053",
+    "prediction": "« Δεν υπάρχουν πια οι οικονομικές εκτελώσεις » του εξηγεί η Κατερίνα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3907",
+    "prediction": "τον αποκαλύπτω"
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 706",
+    "prediction": "Μπορώ να κινητοποιήσω το μηχανισμό της αστυνομίας , αλλά φοβάμαι ότι θα μας χρειαστεί χρόνος για να επεξεργαστούν την κατάσταση."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 30",
+    "prediction": "O Θεοδωρόπουλος υπέδειξε κομματικό αντιπρόσωπο για τη διαρροή προσωπικών δεδομένων εκλογέων."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 38",
+    "prediction": "Ανακαλύπτεις σημαντικές πληροφορίες με πλάγια μέσα."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 67",
+    "prediction": "Ενισχύονται τα χρηματοδοτικά προγράμματα πολιτικής ασφάλειας με δικαιούχους Δήμους της χώρας."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 71",
+    "prediction": "Πράγματα που δεν χρειάζονται κάποιος ανέχει."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 78",
+    "prediction": "Η Άννα Μισέλ Ασημακοπούλου απολογήθηκε για τον τρόπο με τον οποίο επέλαβαν τα προσωπικά δεδομένα των εκλογέων αλλά και για τον τρόπο που τα χρησιμοποίησε."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 274_split1",
+    "prediction": "Θα τα βρούμε στο χαρτιάρι."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 8",
+    "prediction": "\"συνέντευξης\" = εκφορτώσεως"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 19",
+    "prediction": "Ένα χαμηλό ποσοστό ανεργίας, μια αγορά εργασίας που λειτουργεί σαν σύγχρονο ρολόι, ενεργές πολιτικές απασχόλησης που ζηλεύουν όλη στην Ευρώπη και ένα αποτελεσματικό κράτος πρόνοιας έχουν κάνει τη Δανία το παράδειγμα που πρέπει να ακολ"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 125",
+    "prediction": "Τις τελευταίες εβδομάδες περισσότεροι από ένα εκατομμύριο άνθρωποι έχουν διαδηλώσει ενάντια στην ακροδεξιά AfD."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 129",
+    "prediction": "Τις τελευταίες εβδομάδες περισσότεροι από ένα εκατομμύριο άνθρωποι έχουν διαδηλώσει ενάντια στην ακροδεξιά AfD."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 145",
+    "prediction": "Ειδικότερα έξι έργα αντιμετωπίζουν μια σειρά σημαντικών θεμάτων, όπως: καθαρισμός του πόσιμου νερού, με έμφαση στους αναδυόμενους ρύπους, επεξεργασία λυμάτων, συμπεριλαμβανομένων τεχνολογιών βιοαποκατάστασης, με ευκαιρίες για τ"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 156",
+    "prediction": "Ο παίκτης του Ηνίοχου ήταν παντρεμένος στο παρόν με τους ρέφερι της αναμέτρησης."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 200",
+    "prediction": "Το κράτος εμφανίστηκε διά της απουσίας του."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 244",
+    "prediction": "Μάλιστα, κατέληξε, λέγοντας ότι μελετάται το ενδεχόμενο η Αυτοδιοίκηση να συμμετάσχει στη χορήγηση επιδοτήσεων αυτών των κτηνοτρόφων που συνεχίζουν να μην επιτηρούν τα ζώα τους."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 341",
+    "prediction": "Είναι αξιοπρόσεκτο ότι η επιχειρηματολογία ενσωματώνει ερμηνευτικά τη συντηρητική αντίληψη στη φιλελεύθερη προσέγγιση."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 368",
+    "prediction": "Η εξιστόρηση των συνθηκών τριών από αυτές τις υποθέσεις καταδεικνύει τον επείγοντα χαρακτήρα της υπόθεσης των εναγόντων από τη δική τους άποψη."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 415",
+    "prediction": "Μέσα από το στενό περιβάλλον τους, μάλιστα, κάποιοι από τους παραπάνω διοχετεύουν στη μιντιακή αγορά διάφορα σενάρια, όπως ότι τους θέλει ο ανταγωνισμός, ότι τους τάζουν εκπομπές, νέες ζώνες, μεγαλύτερο κασέ, ώστε να αναγνωρίζονται ω"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 443",
+    "prediction": "Από την στιγμή που είχε την προεδρική ευκαιρία, ο υποψήφιος της δεξιάς είναι καθημερινά στην τηλεόραση εφαρμόζοντας την αμερικάνικη συνταγή της μιας καρτ-ποστάλ την ημέρα."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 445",
+    "prediction": "Σε αντιδιαστολή με την παραδοσιακή άσκηση της προεδρίας των προκατόχων του που εμφανίζονταν στα ΜΜΕ σε αραιά διαστήματα και κυρίως σε επίσημες εκδηλώσεις, ο Σαρκοζύ είναι συχνά στη δημοσιότητα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 5762",
+    "prediction": "Η πρώτη σημείωση είναι από τις 14/5 , μια μέρα μετά την επίσκεψη στον υπουργό Εμπορικής Ναυτιλίας."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 3090",
+    "prediction": "Σπαταλώ τον εαυτό μου να βρω ποιο θα έπρεπε να είναι το επόμενο βήμα μου και δε βρίσκω άλλο πιο κατάλληλο από μια επίσκεψη σ το υπουργείο Ναυτιλίας."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 142",
+    "prediction": "Κατανοώ και εγώ και περιμένω να πάει παρακάτω."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 790",
+    "prediction": "Το καταφέρνει οικονομικά."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 4857",
+    "prediction": "Και επειδή δε θέλει να προδώσει τον άντρα της , αλλά και επειδή είναι το μοναδικό χαρακτηριστικό που διαθέτει , τώρα που ο άντρας της είναι στη φυλακή και έχει δυο παιδιά να φροντίσει."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 1108",
+    "prediction": "Μου κοστίζει κάπου ένα μισάωρο να φτάσω από την Γουλιανού σ τη Μιχαήλ Βόδα."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 113",
+    "prediction": "Καταλαβαίνω ότι έτσι δε θα φτάσουμε πουθενά και μετακομίζω."
+  },
+  {
+    "source_sent_id": ". EL-gud-ud-test-UNSEEN.folia.xml 2068",
+    "prediction": "Η Αδριανή ήταν απολύτως βέβαιη ότι επρόκειτο για διαφήμιση και περίμενε να είναι έτοιμο το προϊόν."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 40",
+    "prediction": "Ανακοίνωση για την αποκάλυψη των υπευθύνων για το μπάζωμα στα Τέμπη."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 52",
+    "prediction": "Του αλλάζει ο χώρος."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 53",
+    "prediction": "Δημοσκόπηση: Παραμένουν οι «αντικυβερνητικές προτεραιότητες» για την κυβέρνηση – Ισχυρή η δυναμική του «Κανένα»."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 55",
+    "prediction": "Δύο διαβατήρια ζήτησε το κόμμα της αντιπολίτευσης με την Πειραιώς, σύμφωνα με πληροφορίες της Κουμουνδούρου, να αρνείται τη διεξαγωγή τους."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 89",
+    "prediction": "Η Μαρίνα Σάττι βρίσκεται στο Μάλμε και μας δίνει μια εμπειρία από τις πρώτες της ώρες εκεί."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 100",
+    "prediction": "Καρκίνος: Τι συμβάλλει στην πάθηση του σώματος μας;"
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 157",
+    "prediction": "Η αιτία ήταν η ως τότε πασίγνωστη και πετυχημένη δημοσιογράφος να κάνει την επιλογή να συνταχθεί με το ΚΚΕ."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 189",
+    "prediction": "Πλαφόν σε χρεώσεις - προμήθειες στα POS, αναγκαστικές διατάξεις ανά μήνα από το Πάσχα."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 228",
+    "prediction": "Σφυροκόπημα για την ιδιωτικοποίηση της Υγείας από την αντιπολίτευση - Αυξήθηκαν οι φωνές με Γεωργιάδη-Πολάκη."
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 244",
+    "prediction": "Τι συμβάλλει στην εμφάνιση καρκίνου;"
+  },
+  {
+    "source_sent_id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 284",
+    "prediction": "ΣΥΡΙΖΑ: Οι νοσταλγοί του Χίλτερ με ανοχή της κυβέρνησης επιχειρούν να αναδιατρέψουν την ιστορία."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 33",
+    "prediction": "Ο Γιώργος Παλυβός έχει δημιουργήσει μια από τις πλέον σημαντικές και δυναμικές οινοποιίες της Νεμέας, με την ποικιλία Αγιωργίτικο να είναι αυτόματη αυτή η επιλογή του."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 38",
+    "prediction": "Την ίδια στιγμή η Ουάσιγκτον φαίνεται να έχει προετοιμαστεί στο κρυαστικό διάλογο και την απαντητική επιστολή στο ελληνικό αίτημα για τα F-35."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 74",
+    "prediction": "Η συνέχεια του ΣΥΡΙΖΑ δεν ήταν κατανόητη για το ΚΚΕ."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 115",
+    "prediction": "Περί τις 11.40 το πρωί, κατά τη διάρκεια της θείας λειτουργίας της Κυριακής, δύο ένοπλοι με καλυμμένα πρόσωπα είχαν εισβάλει στον καθολικό ναό της Σάντα Μαρία στον Βαθυρρύακα (Μπουγιούκντερε) στην ευρωπαϊκή πλευρά του Βοσπόρου, έ"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 157",
+    "prediction": "Σύμφωνα με πληροφορίες, το έγγραφο αγώνα, που συντάχθηκε αποτελεί σκάνδαλο για τον ίδιο."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 249",
+    "prediction": "Ο Σουλτάνος, ενόψει της χιλιοστής επετείου της Εγίρας, ζητά από τους καλύτερους μικρογράφους και καλλιγράφους της αυλής του να φιλοτεχνήσουν, με μερική απόκρυπτη πληροφορία, ένα βιβλίο που θα δοξάζει την Οθωμανική Αυτοκρατορία - θέλει"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 323",
+    "prediction": "Και με ένα ταλιράκι έχεις μια συνείδηση πιο άσπρη από τα λευκά."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 414",
+    "prediction": "Βασικό στέλεχος μεγάλου ιδιωτικού καναλιού μάς έλεγε ότι 11 συμβόλαια μετρούν αντίστροφα πριν από τη λήξη και οι συναντήσεις έχουν ήδη αρχίσει κάτω από συνεχή επικοινωνία."
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 431",
+    "prediction": "Κάποιοι στο κανάλι, βέβαια, λένε ότι και ο Μάρκος Σεφερλής αλλά και η Κατερίνα Καραβάτου, οι οποίοι είναι αυτή τη στιγμή στο δυναμικό του καναλιού και κατά το παρελθόν είχαν παρουσιάσει ζωντανές ψυχαγωγικές εκπομπές, θα μπορούσαν κά"
+  },
+  {
+    "source_sent_id": ". EL-trialNonVMWE-UNSEEN.folia.xml 442",
+    "prediction": "Δηλαδή, η αμοιβή του είναι πολύ γερή για δεύτερο βιολί."
+  }
+]
