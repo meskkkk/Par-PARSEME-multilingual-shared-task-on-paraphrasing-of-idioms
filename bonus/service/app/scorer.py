@@ -39,7 +39,7 @@ class Scorer:
     def _download(self, target: Path):
         target.mkdir(parents=True, exist_ok=True)
         base = settings.model_url.rstrip("/")
-        for name in ("scorer_int8.onnx", "tokenizer.json"):
+        for name in ("scorer.onnx", "tokenizer.json"):
             if not (target / name).is_file():
                 log.info("downloading %s/%s", base, name)
                 urllib.request.urlretrieve(f"{base}/{name}", target / name)
@@ -47,7 +47,7 @@ class Scorer:
     def load(self):
         try:
             model_dir = Path(settings.model_dir)
-            if settings.model_url and not (model_dir / "scorer_int8.onnx").is_file():
+            if settings.model_url and not (model_dir / "scorer.onnx").is_file():
                 model_dir = Path("/tmp/model")
                 self._download(model_dir)
             import onnxruntime as ort
@@ -59,7 +59,7 @@ class Scorer:
             if settings.lean_memory:
                 opts.enable_cpu_mem_arena = False
                 opts.enable_mem_pattern = False
-            self.session = ort.InferenceSession(str(model_dir / "scorer_int8.onnx"), opts,
+            self.session = ort.InferenceSession(str(model_dir / "scorer.onnx"), opts,
                                                 providers=["CPUExecutionProvider"])
             self.tok = Tokenizer.from_file(str(model_dir / "tokenizer.json"))
             self.tok.no_padding()

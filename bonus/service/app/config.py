@@ -24,7 +24,7 @@ class Settings:
     batch_wait_ms: float = float(os.getenv("BATCH_WAIT_MS", "4"))
     scorer_workers: int = int(os.getenv("SCORER_WORKERS", "2"))
     ort_threads: int = int(os.getenv("ORT_THREADS", "0"))   # 0 = number of CPUs / workers
-    lean_memory: bool = _bool("LEAN_MEMORY", True)          # no onnxruntime memory arena: fits 512 MB-1 GB free plans
+    lean_memory: bool = _bool("LEAN_MEMORY", False)          # no onnxruntime memory arena: fits 512 MB-1 GB free plans
     breaker_failures: int = int(os.getenv("BREAKER_FAILURES", "5"))
     breaker_cooldown_s: float = float(os.getenv("BREAKER_COOLDOWN_S", "30"))
 

@@ -12,18 +12,13 @@ unchanged; the demo runs the same container.
 
 ---
 
-## 1. Export the model (Kaggle, about 25 minutes)
+## 1. Export the model (Kaggle, about 30 minutes)
 1. Import `bonus/notebooks/m3_bonus_export_scorer.ipynb` into Kaggle.
 2. Set **GPU T4 x2**, turn **Internet on**, then **Save Version → Save & Run All**.
-3. Look at the output of step 10. If it says **USE THE SMALL VERSION**, download the 2 files from
-   `outputs/m3/serving_small/`; otherwise download them from `outputs/m3/serving/`:
-   * `scorer_int8.onnx`
+3. Step 10 prints a table of versions (vocabulary size × int8 setting) and the **CHOSEN** one: the smallest that
+   still ranks rewrites like the full model. From the **Output** tab → `outputs/m3/serving/`, download:
+   * `scorer.onnx`
    * `tokenizer.json`
-
-   Keep them in their own folder on your laptop: both folders use the same file names.
-
-The small version has the same model layers, with the unused rows of the vocabulary removed. It needs about half
-the memory, which matters on 0.5 to 1 GB plans.
 
 ## 2. Put the model in a GitHub release (too big for the repo itself)
 Repo page → **Releases → Draft a new release** → tag `scorer-v1` → drag in the 2 files → **Publish release**.
@@ -105,7 +100,7 @@ Railway: project → **Settings → Danger → Delete project**. UptimeRobot: de
 
 ### Backup: Render (free, no card)
 Render → **New → Web Service → Existing image** → the same image → **Free** instance → add the same variables →
-**Health Check Path** `/readyz`. Use the **small** model version. Render's free instance is smaller (512 MB RAM) and
+**Health Check Path** `/readyz`. Render's free instance is smaller (512 MB RAM) and
 sleeps after 15 minutes without traffic, so open `/readyz` once before a test or the demo.
 
 ### If the team later gets Azure credits

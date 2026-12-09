@@ -15,7 +15,7 @@ candidate rewrites.
 | `docs/` | Design document (Word + PDF): architecture, decisions, failure handling, load test, cost, business plan |
 
 ## Order of work
-1. Run `m3_bonus_export_scorer` on Kaggle and download `scorer_int8.onnx` + `tokenizer.json`.
+1. Run `m3_bonus_export_scorer` on Kaggle and download `scorer.onnx` + `tokenizer.json`.
 2. Follow `DEPLOY.md`: GitHub release → GitHub Actions image → Railway.
 3. Run `m3_bonus_loadtest` on Kaggle and keep its `results/` folder as evidence.
 4. Fill the highlighted values in the design document with the results, insert the 2 graphs, and export it to PDF.
@@ -25,7 +25,7 @@ candidate rewrites.
 ```bash
 cd service
 pip install -r requirements.txt
-# put scorer_int8.onnx and tokenizer.json in service/model/
+# put scorer.onnx and tokenizer.json in service/model/
 MODEL_DIR=model STORE_PATH=data/answers.json.gz ADMIN_KEY=dev uvicorn app.main:app --port 8000
 curl localhost:8000/readyz
 ```

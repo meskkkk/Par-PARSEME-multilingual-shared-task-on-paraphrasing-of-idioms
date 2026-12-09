@@ -9,7 +9,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 COPY data ./data
-# model/ must contain scorer_int8.onnx and tokenizer.json (from the Kaggle notebook m3-bonus-export-scorer).
+# model/ must contain scorer.onnx and tokenizer.json (from the Kaggle notebook m3-bonus-export-scorer).
 # If it is empty, set MODEL_URL to a folder URL that serves both files and they are downloaded at start.
 COPY model ./model
 
