@@ -24,7 +24,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release download "${{ inputs.model_release }}" --repo "${{ github.repository }}" \
-            --pattern scorer_int8.onnx --pattern tokenizer.json --dir bonus/service/model
+            --pattern scorer.onnx --pattern tokenizer.json --dir bonus/service/model
           ls -la bonus/service/model
 
       - name: Image name (lower case)
