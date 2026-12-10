@@ -1,0 +1,118 @@
+# Load tests for the deployed PlainIdiom API, run from a GitHub Actions runner (the load generator).
+# Kaggle cancels notebooks that send heavy traffic, so the tests run here instead.
+# Copy this file to .github/workflows/ at the ROOT of the repository, then run it from the Actions tab.
+# Needs 2 repository secrets (Settings -> Secrets and variables -> Actions):
+#   PLAINIDIOM_API_KEY    the API_KEYS value from Railway
+#   PLAINIDIOM_ADMIN_KEY  the ADMIN_KEY value from Railway (used only by the failure test)
+name: bonus-loadtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      host:
+        description: "App address, no trailing slash"
+        default: "https://plainidiom-production.up.railway.app"
+      p95_limit_ms:
+        description: "Latency target: p95 at most this many ms"
+        default: "2000"
+      max_users:
+        description: "Step test stops at this many users"
+        default: "300"
+      run_step:
+        description: "Run the step test"
+        type: boolean
+        default: true
+      run_failure:
+        description: "Run the failure test (app must have exactly 1 replica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  loadtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      HOST: ${{ inputs.host }}
+      API_KEY: ${{ secrets.PLAINIDIOM_API_KEY }}
+      ADMIN_KEY: ${{ secrets.PLAINIDIOM_ADMIN_KEY }}
+      LT: bonus/loadtest
+      R: results
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Locust
+        run: pip install -q locust requests pandas matplotlib
+
+      - name: Check the app answers
+        run: |
+          mkdir -p $R
+          test -n "$API_KEY" || { echo "Secret PLAINIDIOM_API_KEY is missing"; exit 1; }
+          curl -sf "$HOST/readyz" | tee $R/readyz_before.json
+          grep -q '"model":"ok"' $R/readyz_before.json
+          head -1 $LT/requests.jsonl | python -c "import sys,json; q=json.loads(sys.stdin.read()); print(json.dumps({k:q[k] for k in ('marked','lang','candidates')}))" > one.json
+          code=$(curl -s -o $R/one_answer.json -w '%{http_code}' -X POST "$HOST/v1/select" \
+                 -H "X-API-Key: $API_KEY" -H 'content-type: application/json' --data @one.json)
+          echo; echo "HTTP $code"; cat $R/one_answer.json; echo
+          test "$code" = "200"
+
+      - name: Step test (10 to 30 minutes)
+        if: ${{ inputs.run_step }}
+        env:
+          STEP_USERS: "5"
+          STEP_SECONDS: "60"
+          MAX_USERS: ${{ inputs.max_users }}
+          MODES_FILE: results/modes_step.csv
+        run: |
+          start=$(date +%s)
+          locust -f $LT/locustfile.py --host "$HOST" --headless --only-summary \
+            --csv $R/step --csv-full-history --html $R/step.html || true
+          echo "step test took $(( ($(date +%s) - start) / 60 )) min"
+          python $LT/analyze.py $R/step --p95-limit-ms ${{ inputs.p95_limit_ms }}
+          cat $R/max_users.json || true
+
+      - name: Rest 60 s between tests
+        if: ${{ inputs.run_step && inputs.run_failure }}
+        run: sleep 60
+
+      - name: Failure test (about 7 minutes; model off at 2 min, on at 4 min)
+        if: ${{ inputs.run_failure }}
+        env:
+          FAILURE_TEST: "1"
+          FAILURE_USERS: "50"
+          FAILURE_SECONDS: "360"
+          MODES_FILE: results/modes.csv
+        run: |
+          test -n "$ADMIN_KEY" || { echo "Secret PLAINIDIOM_ADMIN_KEY is missing"; exit 1; }
+          switch() {
+            sleep $2
+            echo "[$2 s] model enabled=$1: $(curl -s -X POST "$HOST/admin/model" -H "X-Admin-Key: $ADMIN_KEY" \
+                 -H 'content-type: application/json' -d "{\"enabled\": $1}")" | tee -a $R/failure_events.txt
+          }
+          switch false 120 &
+          switch true 240 &
+          locust -f $LT/locustfile.py --host "$HOST" --headless --only-summary \
+            --csv $R/failure --csv-full-history --html $R/failure.html || true
+          wait
+          # make sure the model is back on, whatever happened above
+          curl -s -X POST "$HOST/admin/model" -H "X-Admin-Key: $ADMIN_KEY" -H 'content-type: application/json' \
+               -d '{"enabled": true}'; echo
+          python $LT/analyze.py $R/failure --failure --modes $R/modes.csv --events "120:model off,240:model on"
+          cat $R/failure_summary.json || true
+
+      - name: App state after the tests
+        if: always()
+        run: curl -s "$HOST/readyz" | tee $R/readyz_after.json || true
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loadtest-results
+          path: results/
