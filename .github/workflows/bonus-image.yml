@@ -46,9 +46,9 @@ jobs:
 
       - name: Smoke test the image
         run: |
-          docker run -d -p 8000:8000 --name t ${{ env.IMAGE }}:latest
+          docker run -d -p 8000:8000 --name smoke ${{ env.IMAGE }}:latest
           for i in $(seq 1 60); do curl -sf localhost:8000/readyz && break; sleep 2; done
           curl -s localhost:8000/readyz
           curl -s -X POST localhost:8000/v1/select -H 'content-type: application/json' \
             -d '{"marked":"He [[kicked the bucket]] last year.","lang":"EN","candidates":["He kicked the bucket last year.","He died last year."]}'
-          docker logs t | tail -20
+          docker logs smoke | tail -20
