@@ -3,7 +3,8 @@
 Each virtual user is one person using the product: they send one sentence with its candidate rewrites to
 POST /v1/select (the model: filter + scorer), wait 1 to 2 seconds (reading the answer), and send the next one.
 The 1,601 requests in requests.jsonl are the team's real dev sentences with the idiom marks from the encoder finder
-and up to 8 real candidate rewrites from Models 2 and 3.
+and 4 real candidate rewrites from Models 2 and 3 (the product asks the LLM for 4 per rewrite;
+change with CANDIDATES).
 
 Step load (default): start at 5 users, add 5 every 60 s, until 300 users or until the system clearly fails
 (more than 5% errors over a full step, or p95 latency above 5 s), whichever comes first. analyze.py then reports the highest step that kept
@@ -32,6 +33,7 @@ MAX_USERS = int(os.getenv("MAX_USERS", "300"))
 STOP_ERROR_RATE = float(os.getenv("STOP_ERROR_RATE", "0.05"))
 STOP_P95_MS = float(os.getenv("STOP_P95_MS", "5000"))     # also stop when the system is clearly overloaded
 FAILURE_TEST = os.getenv("FAILURE_TEST", "0") == "1"
+CANDIDATES = int(os.getenv("CANDIDATES", "4"))           # the product asks the LLM for 4 candidates per rewrite
 FAILURE_USERS = int(os.getenv("FAILURE_USERS", "50"))
 FAILURE_SECONDS = int(os.getenv("FAILURE_SECONDS", "360"))
 MODES_FILE = Path(os.getenv("MODES_FILE", "results/modes.csv"))
@@ -61,7 +63,7 @@ class Reader(HttpUser):
     @task
     def select(self):
         q = random.choice(REQUESTS)
-        body = {"marked": q["marked"], "lang": q["lang"], "candidates": q["candidates"]}
+        body = {"marked": q["marked"], "lang": q["lang"], "candidates": q["candidates"][:CANDIDATES]}
         headers = {"X-API-Key": API_KEY} if API_KEY else {}
         with self.client.post("/v1/select", json=body, headers=headers, name="/v1/select",
                               catch_response=True, timeout=30) as r:

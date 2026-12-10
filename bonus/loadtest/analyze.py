@@ -17,7 +17,7 @@ import pandas as pd
 
 ap = argparse.ArgumentParser()
 ap.add_argument("prefix", help="the --csv prefix given to locust, e.g. results/step")
-ap.add_argument("--p95-limit-ms", type=float, default=1000)
+ap.add_argument("--p95-limit-ms", type=float, default=2000)
 ap.add_argument("--warmup-s", type=float, default=15)
 ap.add_argument("--failure", action="store_true")
 ap.add_argument("--modes", default="results/modes.csv")

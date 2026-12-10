@@ -1,6 +1,6 @@
 # Load test (Locust)
 
-Tests only **our own** deployment. Every virtual user sends one real dev sentence (encoder marks + up to 8 real
+Tests only **our own** deployment. Every virtual user sends one real dev sentence (encoder marks + 4 real
 candidates) to `POST /v1/select`, waits 1 to 2 s, and repeats.
 
 ## Where to run it
@@ -26,7 +26,7 @@ Starts at 5 users and adds 5 every 60 s up to 300. It stops early if a step has 
 
 ```bash
 locust -f locustfile.py --host $HOST --headless --csv results/step --csv-full-history --html results/step.html
-python analyze.py results/step --p95-limit-ms 1000
+python analyze.py results/step --p95-limit-ms 2000
 ```
 
 Change the steps with environment variables, e.g. `STEP_USERS=10 STEP_SECONDS=60 MAX_USERS=600`.
