@@ -45,7 +45,13 @@ if not args.failure:
     ok = steps[steps.sustained]
     best = int(ok.users.max()) if len(ok) else 0
     # the answer is the highest step BEFORE the first failing step
-    first_bad = steps[~steps.sustained].users.min() if (~steps.sustained).any() else None
+    # a failing FIRST step followed by passing steps is the cold start (first calls after a restart are slow);
+    # it is reported separately and does not end the search
+    cold_start = None
+    if len(steps) > 1 and not steps.sustained.iloc[0] and steps.sustained.iloc[1]:
+        cold_start = int(steps.users.iloc[0])
+    later = steps if cold_start is None else steps.iloc[1:]
+    first_bad = later[~later.sustained].users.min() if (~later.sustained).any() else None
     if first_bad is not None:
         below = ok[ok.users < first_bad]
         best = int(below.users.max()) if len(below) else 0
@@ -53,7 +59,8 @@ if not args.failure:
     print(steps.to_string(index=False))
     summary = {"max_concurrent_users": best, "p95_limit_ms": args.p95_limit_ms, "error_limit_pct": 1.0,
                "at_max": ok[ok.users == best].to_dict("records")[0] if best else None,
-               "first_failing_step": None if first_bad is None else int(first_bad)}
+               "first_failing_step": None if first_bad is None else int(first_bad),
+               "cold_start_step": cold_start, "reached_max_step": first_bad is None}
     json.dump(summary, open(out / "max_users.json", "w"), indent=1)
     print("\nMAX CONCURRENT USERS:", json.dumps(summary, indent=1))
 

@@ -72,7 +72,10 @@ class Reader(HttpUser):
                 r.failure(f"HTTP {r.status_code}")
                 return
             try:
-                mode = r.json().get("mode", "?")
+                js = r.json()
+                mode = js.get("mode", "?")
+                if js.get("source") == "cache":       # answered from the LRU cache, the model did not run
+                    mode += "+cache"
             except ValueError:
                 count_mode("error")
                 r.failure("not JSON")
