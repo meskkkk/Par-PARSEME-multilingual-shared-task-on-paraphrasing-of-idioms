@@ -1,0 +1,2 @@
+[120 s] model enabled=false: {"replica":"80585d8b","model":"switched off","extra_delay_ms":0}
+[240 s] model enabled=true: {"replica":"80585d8b","model":"ok","extra_delay_ms":0}

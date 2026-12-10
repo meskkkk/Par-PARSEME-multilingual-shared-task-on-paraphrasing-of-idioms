@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/v1/select,CatchResponseError('HTTP 0'),15,2026-12-10T11:08:29Z,2026-12-10T11:08:33Z
+POST,/v1/select,CatchResponseError('HTTP 502'),88,2026-12-10T11:08:42Z,2026-12-10T11:08:50Z

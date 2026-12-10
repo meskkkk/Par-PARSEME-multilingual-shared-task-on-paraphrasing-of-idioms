@@ -1,0 +1,4 @@
+users,rps,p50_ms,p95_ms,errors_pct,requests,sustained
+5,2.7,360.0,1500.0,0.0,107,True
+10,5.9,78.0,110.0,0.0,261,True
+15,5.4,2100.0,2100.0,100.0,103,False

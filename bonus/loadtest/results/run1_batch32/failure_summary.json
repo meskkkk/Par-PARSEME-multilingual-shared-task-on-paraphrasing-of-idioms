@@ -1,0 +1,10 @@
+{
+ "requests": 5666,
+ "failures": 501,
+ "errors_pct": 8.842,
+ "answers_by_mode": {
+  "error": 501,
+  "fallback_filter_first": 5157,
+  "scorer": 8
+ }
+}

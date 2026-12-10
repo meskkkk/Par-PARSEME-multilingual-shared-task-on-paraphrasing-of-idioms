@@ -1,0 +1,9 @@
+{
+ "requests": 10757,
+ "failures": 0,
+ "errors_pct": 0.0,
+ "answers_by_mode": {
+  "fallback_filter_first": 10740,
+  "scorer": 18
+ }
+}

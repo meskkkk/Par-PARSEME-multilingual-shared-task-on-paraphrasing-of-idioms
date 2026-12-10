@@ -1,0 +1,17 @@
+{
+ "max_concurrent_users": 300,
+ "p95_limit_ms": 2000.0,
+ "error_limit_pct": 1.0,
+ "at_max": {
+  "users": 300,
+  "rps": 174.3,
+  "p50_ms": 96.0,
+  "p95_ms": 110.0,
+  "errors_pct": 0.0,
+  "requests": 7852,
+  "sustained": true
+ },
+ "first_failing_step": null,
+ "cold_start_step": 5,
+ "reached_max_step": true
+}
