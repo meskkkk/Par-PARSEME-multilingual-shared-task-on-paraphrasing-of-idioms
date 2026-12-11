@@ -37,6 +37,7 @@ CANDIDATES = int(os.getenv("CANDIDATES", "4"))           # the product asks the 
 FAILURE_USERS = int(os.getenv("FAILURE_USERS", "50"))
 FAILURE_SECONDS = int(os.getenv("FAILURE_SECONDS", "360"))
 MODES_FILE = Path(os.getenv("MODES_FILE", "results/modes.csv"))
+PER_PROCESS = os.getenv("MODES_PER_PROCESS") == "1"     # with --processes, every worker writes its own file
 
 # per-second count of how each request was answered (scorer / fallback / error), for the failure-test graph
 MODE_COUNTS: dict[tuple[int, str], int] = {}
@@ -47,10 +48,14 @@ def count_mode(mode: str):
     MODE_COUNTS[key] = MODE_COUNTS.get(key, 0) + 1
 
 
+@events.test_stop.add_listener
 @events.quitting.add_listener
 def save_modes(environment, **kwargs):
-    MODES_FILE.parent.mkdir(parents=True, exist_ok=True)
-    with open(MODES_FILE, "w", newline="") as f:
+    if not MODE_COUNTS:                           # a process with no requests (the master) writes nothing
+        return
+    path = MODES_FILE.with_name(f"{MODES_FILE.stem}_{os.getpid()}.csv") if PER_PROCESS else MODES_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["timestamp", "mode", "count"])
         for (ts, mode), n in sorted(MODE_COUNTS.items()):
