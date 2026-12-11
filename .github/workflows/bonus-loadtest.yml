@@ -18,6 +18,12 @@ on:
       max_users:
         description: "Step test stops at this many users"
         default: "300"
+      step_users:
+        description: "Users added at each 60 s step"
+        default: "5"
+      processes:
+        description: "Locust processes (use 4 above about 500 users, so the load generator is not the limit)"
+        default: "1"
       run_step:
         description: "Run the step test"
         type: boolean
@@ -65,13 +71,15 @@ jobs:
       - name: Step test (10 to 30 minutes)
         if: ${{ inputs.run_step }}
         env:
-          STEP_USERS: "5"
+          STEP_USERS: ${{ inputs.step_users }}
+          MODES_PER_PROCESS: ${{ inputs.processes != '1' && '1' || '0' }}
           STEP_SECONDS: "60"
           MAX_USERS: ${{ inputs.max_users }}
           MODES_FILE: results/modes_step.csv
         run: |
           start=$(date +%s)
-          locust -f $LT/locustfile.py --host "$HOST" --headless --only-summary \
+          PROC=""; [ "${{ inputs.processes }}" != "1" ] && PROC="--processes ${{ inputs.processes }}"
+          locust -f $LT/locustfile.py --host "$HOST" --headless --only-summary $PROC \
             --csv $R/step --csv-full-history --html $R/step.html || true
           echo "step test took $(( ($(date +%s) - start) / 60 )) min"
           python $LT/analyze.py $R/step --p95-limit-ms ${{ inputs.p95_limit_ms }}
