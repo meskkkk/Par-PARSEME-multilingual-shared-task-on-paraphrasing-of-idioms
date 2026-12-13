@@ -22,7 +22,7 @@ import uuid
 from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
-from fastapi.responses import JSONResponse, PlainTextResponse
+from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
 from pydantic import BaseModel, Field
 
 from .config import settings
@@ -31,6 +31,7 @@ from .metrics import metrics
 from .scorer import ScorerUnavailable, scorer
 from .store import LRUCache, store
 from .textcheck import filter_candidates, spans
+from .ui import PAGE
 
 logging.basicConfig(level=logging.INFO, format='{"time":"%(asctime)s","level":"%(levelname)s","logger":"%(name)s","msg":"%(message)s"}')
 log = logging.getLogger("api")
@@ -193,6 +194,12 @@ async def timing(request: Request, call_next):
     metrics.inc("requests_total", path=path, status=str(status))
     response.headers["X-Replica"] = REPLICA
     return response
+
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+async def home():
+    """Demo page for people; it calls /v1/select and /v1/rewrite on the same address."""
+    return HTMLResponse(PAGE)
 
 
 @app.get("/healthz")
