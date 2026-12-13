@@ -51,7 +51,7 @@ PAGE = r"""<!DOCTYPE html>
   <div class="card">
     <div class="row">
       <div>
-        <label for="marked">Sentence <span class="hint">· the idiom is found automatically (or mark it with [[ ]])</span></label>
+        <label for="marked">Sentence</label>
         <input id="marked" placeholder="e.g. He kicked the bucket last year.">
       </div>
       <div>
@@ -59,18 +59,16 @@ PAGE = r"""<!DOCTYPE html>
         <input id="lang" placeholder="EN" maxlength="3">
       </div>
     </div>
-    <label for="cands">Candidate rewrites <span class="hint">· optional, one per line, for "Pick the best of my candidates" (the model filters them and picks the best)</span></label>
+    <label for="cands">Candidate rewrites <span class="hint">(optional)</span></label>
     <textarea id="cands" rows="5" placeholder="e.g.&#10;He died last year.&#10;He passed away last year.&#10;He kicked the bucket last year."></textarea>
     <div style="margin-top:14px">
-      <label for="key">API key <span class="hint">· the API_KEYS value from Railway → Variables</span></label>
+      <label for="key">API key</label>
       <input id="key" type="password" placeholder="paste your key once" autocomplete="off">
     </div>
     <div class="btns">
       <button class="primary" id="rewrite" title="Full pipeline: idiom finder, generator, filter and scorer">Rewrite</button>
       <button class="ghost" id="pick" title="Our filter and scorer pick the best of your own candidates">Pick the best of my candidates</button>
-      <button class="ghost" id="example">Fill an example</button>
     </div>
-    <div class="status" id="status"><span class="dot"></span>checking the service…</div>
   </div>
 
   <div class="out" id="out"></div>
@@ -83,18 +81,6 @@ const store = { get(k){ try { return localStorage.getItem(k) || ""; } catch(e){ 
 $("key").value = store.get("plainidiom_key");
 $("key").addEventListener("change", () => store.set("plainidiom_key", $("key").value.trim()));
 
-const EXAMPLES = [
-  ["He kicked the bucket last year.", "EN", ["He kicked the bucket last year.", "He died last year.", "He kicked a bucket with his foot last year.", "He passed away last year."]],
-  ["Don't worry, the exam was a piece of cake.", "EN", ["Don't worry, the exam was a piece of cake.", "Don't worry, the exam was very easy.", "Don't worry, the exam was a slice of cake.", "Don't worry, the exam was simple."]],
-  ["She finally spilled the beans about the party.", "EN", ["She finally spilled the beans about the party.", "She finally revealed the secret about the party.", "She finally dropped the beans at the party.", "She finally told everyone about the party."]],
-];
-let ex = -1;
-$("example").onclick = () => {
-  ex = (ex + 1) % EXAMPLES.length;
-  const [m, l, c] = EXAMPLES[ex];
-  $("marked").value = m; $("lang").value = l; $("cands").value = c.join("\n");
-  $("out").style.display = "none";
-};
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
@@ -111,7 +97,7 @@ function show(res, cands){
   if (!res.ok){
     let msg = res.data.detail || ("error " + res.status);
     if (typeof msg !== "string") msg = JSON.stringify(msg);
-    if (res.status === 401) msg = "Wrong or missing API key. Paste the API_KEYS value from Railway → Variables.";
+    if (res.status === 401) msg = "Wrong or missing API key.";
     out.innerHTML = `<small>Error ${res.status}</small><div class="answer err">${esc(msg)}</div>`;
     return;
   }
@@ -154,10 +140,6 @@ $("rewrite").onclick = () => need([["marked","Write a sentence first."],["lang",
   show(res, null);
 });
 
-fetch("/readyz").then(r => r.json()).then(d => {
-  const ok = d.model === "ok";
-  $("status").innerHTML = `<span class="dot" style="background:${ok ? "#1f7a3a" : "#b3261e"}"></span>service ${esc(d.status)} · model ${esc(d.model)} · generator ${esc(d.generator)} · replica ${esc(d.replica)}`;
-}).catch(() => { $("status").innerHTML = `<span class="dot" style="background:#b3261e"></span>service not reachable`; });
 </script>
 </body>
 </html>
