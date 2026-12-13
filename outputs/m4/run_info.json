@@ -1,0 +1,15 @@
+{
+  "time_utc": "2026-12-13T03:54:07+00:00",
+  "git_commit": "0d4a08d7883667acacaaf0054fa9f28e639205d6",
+  "seed": 42,
+  "config": {
+    "base_model": "Qwen/Qwen3-4B",
+    "rank": 16,
+    "epochs": 1.5,
+    "lr": 0.0002,
+    "targets": "both",
+    "train_marks": "gold",
+    "k": 4,
+    "label": "control_4b"
+  }
+}
