@@ -36,6 +36,8 @@ class Settings:
     gen_candidates: int = int(os.getenv("GEN_CANDIDATES", "4"))
     gen_timeout_s: float = float(os.getenv("GEN_TIMEOUT_S", "20"))
     gen_examples: int = int(os.getenv("GEN_EXAMPLES", "3"))
+    gen_max_tokens: int = int(os.getenv("GEN_MAX_TOKENS", "1024"))
+    gen_reasoning_effort: str = os.getenv("GEN_REASONING_EFFORT", "")
 
     # --- data, cache, queue ---
     store_path: str = os.getenv("STORE_PATH", "/app/data/answers.json.gz")

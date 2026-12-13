@@ -2,7 +2,8 @@
 
 It is a replaceable box. The same code talks to a free hosted API (e.g. Groq or Google's Gemini API), to vLLM
 serving Qwen3-8B (Model 2's generator), or to a fine-tuned small model (Model 4), by changing three
-environment variables: GEN_BASE_URL, GEN_API_KEY, GEN_MODEL.
+environment variables: GEN_BASE_URL, GEN_API_KEY, GEN_MODEL. The live demo uses Groq's free tier
+(GEN_BASE_URL=https://api.groq.com/openai/v1, GEN_MODEL=openai/gpt-oss-120b).
 
 The prompt follows Model 2's design: the idiom is marked with [[ ]], similar solved examples from the training data
 are shown (retrieval), and the model must change only the marked words. One answer at low temperature plus
@@ -41,6 +42,7 @@ def build_messages(marked: str, lang: str) -> list[dict]:
 
 
 def clean_answer(text: str) -> str:
+    text = text or ""
     text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
     text = text.split("\n")[0].strip().strip('"').strip()
     return text.replace("[[", "").replace("]]", "")
@@ -62,13 +64,17 @@ class Generator:
             await self.client.aclose()
 
     async def _one(self, messages, temperature: float) -> str:
+        body = {"model": settings.gen_model, "messages": messages, "temperature": temperature,
+                "top_p": 0.95, "max_tokens": settings.gen_max_tokens}
+        # Reasoning models (e.g. gpt-oss) spend output tokens on thinking first: keep it short.
+        effort = settings.gen_reasoning_effort or ("low" if "gpt-oss" in settings.gen_model else "")
+        if effort:
+            body["reasoning_effort"] = effort
         r = await self.client.post(
             settings.gen_base_url.rstrip("/") + "/chat/completions",
-            headers={"Authorization": f"Bearer {settings.gen_api_key}"},
-            json={"model": settings.gen_model, "messages": messages, "temperature": temperature,
-                  "top_p": 0.95, "max_tokens": 200})
+            headers={"Authorization": f"Bearer {settings.gen_api_key}"}, json=body)
         r.raise_for_status()
-        return clean_answer(r.json()["choices"][0]["message"]["content"])
+        return clean_answer(r.json()["choices"][0]["message"].get("content") or "")
 
     async def candidates(self, marked: str, lang: str) -> list[str]:
         if not self.configured:
@@ -76,7 +82,7 @@ class Generator:
         messages = build_messages(marked, lang)
         temps = [0.2] + [0.8] * (max(1, settings.gen_candidates) - 1)
         results = await asyncio.gather(*[self._one(messages, t) for t in temps], return_exceptions=True)
-        out = [r for r in results if isinstance(r, str) and r]
+        out = list(dict.fromkeys(r for r in results if isinstance(r, str) and r))  # drop empty and duplicate answers
         if not out:
             first_error = next((r for r in results if isinstance(r, Exception)), None)
             raise GeneratorUnavailable(f"generator failed: {first_error!r}"[:200])
