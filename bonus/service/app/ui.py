@@ -52,18 +52,15 @@ PAGE = r"""<!DOCTYPE html>
     <div class="row">
       <div>
         <label for="marked">Sentence <span class="hint">· put the idiom between [[ ]]</span></label>
-        <input id="marked" value="He [[kicked the bucket]] last year.">
+        <input id="marked" placeholder="e.g. He [[kicked the bucket]] last year.">
       </div>
       <div>
         <label for="lang">Language <span class="hint">· code</span></label>
-        <input id="lang" value="EN" maxlength="3">
+        <input id="lang" placeholder="EN" maxlength="3">
       </div>
     </div>
     <label for="cands">Candidate rewrites <span class="hint">· one per line (the model filters them and picks the best)</span></label>
-    <textarea id="cands" rows="5">He kicked the bucket last year.
-He died last year.
-He kicked a bucket with his foot last year.
-He passed away last year.</textarea>
+    <textarea id="cands" rows="5" placeholder="e.g.&#10;He died last year.&#10;He passed away last year.&#10;He kicked the bucket last year."></textarea>
     <div style="margin-top:14px">
       <label for="key">API key <span class="hint">· the API_KEYS value from Railway → Variables</span></label>
       <input id="key" type="password" placeholder="paste your key once" autocomplete="off">
@@ -71,7 +68,7 @@ He passed away last year.</textarea>
     <div class="btns">
       <button class="primary" id="pick">Pick the best rewrite</button>
       <button class="ghost" id="rewrite" title="Uses the full pipeline: cache, stored answers, generator">Rewrite without candidates</button>
-      <button class="ghost" id="example">Another example</button>
+      <button class="ghost" id="example">Fill an example</button>
     </div>
     <div class="status" id="status"><span class="dot"></span>checking the service…</div>
   </div>
@@ -91,7 +88,7 @@ const EXAMPLES = [
   ["Don't worry, the exam was [[a piece of cake]].", "EN", ["Don't worry, the exam was a piece of cake.", "Don't worry, the exam was very easy.", "Don't worry, the exam was a slice of cake.", "Don't worry, the exam was simple."]],
   ["She finally [[spilled the beans]] about the party.", "EN", ["She finally spilled the beans about the party.", "She finally revealed the secret about the party.", "She finally dropped the beans at the party.", "She finally told everyone about the party."]],
 ];
-let ex = 0;
+let ex = -1;
 $("example").onclick = () => {
   ex = (ex + 1) % EXAMPLES.length;
   const [m, l, c] = EXAMPLES[ex];
@@ -139,12 +136,18 @@ async function run(btn, fn){
   document.querySelectorAll("button").forEach(b => b.disabled = false);
 }
 
-$("pick").onclick = () => run(this, async () => {
+function need(fields){
+  for (const [id, msg] of fields){
+    if (!$(id).value.trim()){ $("out").style.display="block"; $("out").innerHTML = `<div class="answer err">${msg}</div>`; $(id).focus(); return false; }
+  }
+  return true;
+}
+$("pick").onclick = () => need([["marked","Write a sentence first, with the idiom between [[ ]]."],["lang","Write the language code (e.g. EN)."],["cands","Write at least one candidate rewrite (one per line)."],["key","Paste the API key first."]]) && run(this, async () => {
   const cands = $("cands").value.split("\n").map(s => s.trim()).filter(Boolean);
   const res = await call("/v1/select", { marked: $("marked").value.trim(), lang: $("lang").value.trim(), candidates: cands });
   show(res, cands);
 });
-$("rewrite").onclick = () => run(this, async () => {
+$("rewrite").onclick = () => need([["marked","Write a sentence first, with the idiom between [[ ]]."],["lang","Write the language code (e.g. EN)."],["key","Paste the API key first."]]) && run(this, async () => {
   const res = await call("/v1/rewrite", { marked: $("marked").value.trim(), lang: $("lang").value.trim() });
   show(res, null);
 });
