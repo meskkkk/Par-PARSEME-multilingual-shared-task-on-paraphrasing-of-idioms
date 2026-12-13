@@ -43,7 +43,7 @@ job_queue: asyncio.Queue | None = None
 
 # ---------------- request / response models ----------------
 class SelectRequest(BaseModel):
-    marked: str = Field(..., description="source sentence with the idiom in [[ ]]")
+    marked: str = Field(..., description="source sentence; mark the idiom with [[ ]] or leave it unmarked to find it automatically")
     lang: str = Field(..., min_length=2, max_length=3)
     candidates: list[str] = Field(..., min_length=1)
 
@@ -79,13 +79,40 @@ def check_key(x_api_key: str | None = Header(default=None)):
 def check_input(marked: str, lang: str, candidates: list[str] | None = None):
     if len(marked) > settings.max_chars:
         raise HTTPException(413, f"sentence longer than {settings.max_chars} characters")
-    if not spans(marked):
-        raise HTTPException(422, "mark the idiom with [[ ]], e.g. 'He [[kicked the bucket]] yesterday.'")
+    if not marked.strip():
+        raise HTTPException(422, "write a sentence")
     if candidates is not None:
         if len(candidates) > settings.max_candidates:
             raise HTTPException(413, f"at most {settings.max_candidates} candidates")
         if any(len(c) > settings.max_chars * 2 for c in candidates):
             raise HTTPException(413, "candidate too long")
+
+
+# ---------------- idiom marks: from the user, or found automatically ----------------
+FOUND: dict[tuple, str | None] = {}      # small cache of found idioms (sentence -> marked sentence)
+
+
+async def ensure_marked(sentence: str, lang: str) -> tuple[str, str]:
+    """Return (marked sentence, "user" or "auto"). Unmarked input goes through the idiom finder."""
+    if spans(sentence):
+        return sentence, "user"
+    key = (lang.upper(), sentence.strip())
+    if key not in FOUND:
+        try:
+            FOUND[key] = await generator.find_idiom(sentence.strip(), lang)
+        except GeneratorUnavailable:
+            metrics.inc("idiom_finder_total", result="unavailable")
+            raise HTTPException(422, "the automatic idiom finder is off (no generator configured): mark the idiom "
+                                     "with [[ ]], e.g. 'He [[kicked the bucket]] yesterday.'")
+        if len(FOUND) > 5000:
+            FOUND.pop(next(iter(FOUND)))
+    marked = FOUND[key]
+    if not marked:
+        FOUND.pop(key, None)            # do not keep failures: the next try may succeed
+        metrics.inc("idiom_finder_total", result="not_found")
+        raise HTTPException(422, "no idiom found in this sentence; if there is one, mark it with [[ ]]")
+    metrics.inc("idiom_finder_total", result="found")
+    return marked, "auto"
 
 
 # ---------------- the model step: filter + scorer, with fallback ----------------
@@ -141,7 +168,9 @@ async def job_worker():
         for i, item in enumerate(job["items"]):
             for attempt in range(3):                       # retries with backoff
                 try:
-                    job["results"][i] = await rewrite_one(item["marked"], item["lang"])
+                    marked, how = await ensure_marked(item["marked"], item["lang"])
+                    job["results"][i] = {**await rewrite_one(marked, item["lang"]), "marked": marked,
+                                         "idiom_marked_by": how}
                     break
                 except Exception as e:
                     job["results"][i] = {"error": str(e)[:200]}
@@ -222,16 +251,18 @@ async def metrics_endpoint():
 @app.post("/v1/select")
 async def select(req: SelectRequest, _=Depends(check_key)):
     check_input(req.marked, req.lang, req.candidates)
-    return await pick(req.marked, req.lang.upper(), req.candidates)
+    marked, how = await ensure_marked(req.marked, req.lang)
+    return {**await pick(marked, req.lang.upper(), req.candidates), "marked": marked, "idiom_marked_by": how}
 
 
 @app.post("/v1/rewrite")
 async def rewrite(req: RewriteRequest, _=Depends(check_key)):
     check_input(req.marked, req.lang)
+    marked, how = await ensure_marked(req.marked, req.lang)
     try:
-        return await rewrite_one(req.marked, req.lang)
+        return {**await rewrite_one(marked, req.lang), "marked": marked, "idiom_marked_by": how}
     except GeneratorUnavailable as e:
-        job_id = new_job([{"marked": req.marked, "lang": req.lang}])
+        job_id = new_job([{"marked": marked, "lang": req.lang}])
         return JSONResponse(status_code=503, headers={"Retry-After": "30"},
                             content={"detail": f"rewriting is temporarily unavailable ({e}); queued for retry",
                                      "job_id": job_id})

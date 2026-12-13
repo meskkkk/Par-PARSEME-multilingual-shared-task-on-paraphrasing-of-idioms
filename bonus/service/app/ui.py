@@ -46,28 +46,28 @@ PAGE = r"""<!DOCTYPE html>
 <div class="wrap">
   <nav><b>PlainIdiom</b><span>Model 3 · RAG + Best-Pick</span></nav>
   <h1>Make the idiom disappear</h1>
-  <p class="lead">Write a sentence, mark the idiom with <b>[[ ]]</b>, give some candidate rewrites, and the model picks the best idiom-free one.</p>
+  <p class="lead">Write a sentence with an idiom. The app finds the idiom, writes candidate rewrites, and our model picks the best idiom-free one. You can also mark the idiom yourself with <b>[[ ]]</b> or give your own candidates.</p>
 
   <div class="card">
     <div class="row">
       <div>
-        <label for="marked">Sentence <span class="hint">· put the idiom between [[ ]]</span></label>
-        <input id="marked" placeholder="e.g. He [[kicked the bucket]] last year.">
+        <label for="marked">Sentence <span class="hint">· the idiom is found automatically (or mark it with [[ ]])</span></label>
+        <input id="marked" placeholder="e.g. He kicked the bucket last year.">
       </div>
       <div>
         <label for="lang">Language <span class="hint">· code</span></label>
         <input id="lang" placeholder="EN" maxlength="3">
       </div>
     </div>
-    <label for="cands">Candidate rewrites <span class="hint">· one per line (the model filters them and picks the best)</span></label>
+    <label for="cands">Candidate rewrites <span class="hint">· optional, one per line, for "Pick the best of my candidates" (the model filters them and picks the best)</span></label>
     <textarea id="cands" rows="5" placeholder="e.g.&#10;He died last year.&#10;He passed away last year.&#10;He kicked the bucket last year."></textarea>
     <div style="margin-top:14px">
       <label for="key">API key <span class="hint">· the API_KEYS value from Railway → Variables</span></label>
       <input id="key" type="password" placeholder="paste your key once" autocomplete="off">
     </div>
     <div class="btns">
-      <button class="primary" id="pick">Pick the best rewrite</button>
-      <button class="ghost" id="rewrite" title="Uses the full pipeline: cache, stored answers, generator">Rewrite without candidates</button>
+      <button class="primary" id="rewrite" title="Full pipeline: idiom finder, generator, filter and scorer">Rewrite</button>
+      <button class="ghost" id="pick" title="Our filter and scorer pick the best of your own candidates">Pick the best of my candidates</button>
       <button class="ghost" id="example">Fill an example</button>
     </div>
     <div class="status" id="status"><span class="dot"></span>checking the service…</div>
@@ -84,9 +84,9 @@ $("key").value = store.get("plainidiom_key");
 $("key").addEventListener("change", () => store.set("plainidiom_key", $("key").value.trim()));
 
 const EXAMPLES = [
-  ["He [[kicked the bucket]] last year.", "EN", ["He kicked the bucket last year.", "He died last year.", "He kicked a bucket with his foot last year.", "He passed away last year."]],
-  ["Don't worry, the exam was [[a piece of cake]].", "EN", ["Don't worry, the exam was a piece of cake.", "Don't worry, the exam was very easy.", "Don't worry, the exam was a slice of cake.", "Don't worry, the exam was simple."]],
-  ["She finally [[spilled the beans]] about the party.", "EN", ["She finally spilled the beans about the party.", "She finally revealed the secret about the party.", "She finally dropped the beans at the party.", "She finally told everyone about the party."]],
+  ["He kicked the bucket last year.", "EN", ["He kicked the bucket last year.", "He died last year.", "He kicked a bucket with his foot last year.", "He passed away last year."]],
+  ["Don't worry, the exam was a piece of cake.", "EN", ["Don't worry, the exam was a piece of cake.", "Don't worry, the exam was very easy.", "Don't worry, the exam was a slice of cake.", "Don't worry, the exam was simple."]],
+  ["She finally spilled the beans about the party.", "EN", ["She finally spilled the beans about the party.", "She finally revealed the secret about the party.", "She finally dropped the beans at the party.", "She finally told everyone about the party."]],
 ];
 let ex = -1;
 $("example").onclick = () => {
@@ -117,7 +117,9 @@ function show(res, cands){
   }
   const d = res.data, list = cands || d.candidates || [];
   const modeTxt = { scorer:"trained scorer picked it", fallback_filter_first:"fallback: scorer unavailable, first candidate that passed the filter", stored_answer:"stored answer (known sentence)" }[d.mode] || d.mode;
+  const idiom = d.marked ? (d.marked.match(/\[\[(.+?)\]\]/g) || []).map(x => x.slice(2, -2)).join(" … ") : "";
   let html = `<small>Idiom-free rewrite</small><div class="answer">${esc(d.answer)}</div>
+              ${idiom ? `<div class="meta">idiom: <b>${esc(idiom)}</b> · ${d.idiom_marked_by === "auto" ? "found automatically" : "marked by you"}</div>` : ""}
               <div class="meta">${esc(modeTxt)} · answered in ${res.ms} ms${d.source ? " · source: " + esc(d.source) : ""}</div>`;
   if (list.length){
     html += `<ul class="cands">` + list.map((c,i) => {
@@ -142,12 +144,12 @@ function need(fields){
   }
   return true;
 }
-$("pick").onclick = () => need([["marked","Write a sentence first, with the idiom between [[ ]]."],["lang","Write the language code (e.g. EN)."],["cands","Write at least one candidate rewrite (one per line)."],["key","Paste the API key first."]]) && run(this, async () => {
+$("pick").onclick = () => need([["marked","Write a sentence first."],["lang","Write the language code (e.g. EN)."],["cands","Write at least one candidate rewrite (one per line)."],["key","Paste the API key first."]]) && run(this, async () => {
   const cands = $("cands").value.split("\n").map(s => s.trim()).filter(Boolean);
   const res = await call("/v1/select", { marked: $("marked").value.trim(), lang: $("lang").value.trim(), candidates: cands });
   show(res, cands);
 });
-$("rewrite").onclick = () => need([["marked","Write a sentence first, with the idiom between [[ ]]."],["lang","Write the language code (e.g. EN)."],["key","Paste the API key first."]]) && run(this, async () => {
+$("rewrite").onclick = () => need([["marked","Write a sentence first."],["lang","Write the language code (e.g. EN)."],["key","Paste the API key first."]]) && run(this, async () => {
   const res = await call("/v1/rewrite", { marked: $("marked").value.trim(), lang: $("lang").value.trim() });
   show(res, null);
 });
