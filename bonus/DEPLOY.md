@@ -45,7 +45,7 @@ The image is now `ghcr.io/<repo-owner-lowercase>/plainidiom:latest`.
    | `API_KEYS` | a long random string, e.g. from https://www.random.org/strings (this is the key clients send) |
    | `ADMIN_KEY` | another long random string (for the failure test) |
    | `SCORER_WORKERS` | `1` |
-   | `BATCH_MAX_PAIRS` | `32` |
+   | `BATCH_MAX_PAIRS` | `8` (32 ran out of the 1 GB memory in load test run 1) |
 
 4. **Settings → Networking → Generate Domain**. If it asks for a port, enter `8080` and add the variable
    `PORT=8080`. You get an address like `https://plainidiom-production.up.railway.app`.
@@ -66,6 +66,29 @@ curl -X POST $HOST/v1/select -H "X-API-Key: <API_KEYS value>" -H "content-type: 
 
 The answer should have `"mode": "scorer"` and pick "He died last year.".
 
+Open `$HOST/` in a browser: the **web demo page** (sentence, language and API-key fields; the status line reads
+`/readyz`). "Pick the best rewrite" calls `/v1/select` with your own candidates; "Rewrite" calls `/v1/rewrite`.
+
+### 4b. Turn on the generator (free, so the app writes the candidates itself)
+Without a generator, `/v1/rewrite` only answers the 1,601 stored dev sentences and returns 503 for new ones. Any
+OpenAI-compatible API works. We use **Groq's free tier** (no card):
+1. https://console.groq.com → **API Keys → Create API Key**.
+2. Railway → service → **Variables → Raw Editor** → add (keep the other variables) → **Update Variables → Deploy**:
+
+   ```
+   GENERATOR=openai
+   GEN_BASE_URL=https://api.groq.com/openai/v1
+   GEN_API_KEY=<your Groq key>
+   GEN_MODEL=openai/gpt-oss-120b
+   ```
+3. Refresh `$HOST/`: the status line says **generator on**. Type only a sentence with the idiom in [[ ]] and press
+   "Rewrite": the LLM writes 4 candidates (`GEN_CANDIDATES`) and the scorer picks the best.
+
+Notes: Groq retired `llama-3.3-70b-versatile` in August 2026 (it returns HTTP 404); check the Groq **Models** page
+for current names. For reasoning models (gpt-oss) the service sends `reasoning_effort=low` and allows
+`GEN_MAX_TOKENS=1024`. The free tier allows about 30 requests per minute (one rewrite uses 4). Never show the key
+on screen, and delete it after the demo.
+
 ## 5. Monitoring, alerts and budget
 * **Metrics**: service → **Metrics** (CPU, memory, network). Take screenshots during the load tests.
 * **Logs**: service → **Logs**. The service writes one JSON line per event, including every fallback.
@@ -76,8 +99,10 @@ The answer should have `"mode": "scorer"` and pick "He died last year.".
   **Usage** in the workspace settings.
 
 ## 6. Load test and failure test
-Run `bonus/notebooks/m3_bonus_loadtest.ipynb` on Kaggle (CPU, Internet on). It needs `HOST`, `API_KEY` and
-`ADMIN_KEY`.
+Run the **bonus-loadtest** workflow (Actions tab → bonus-loadtest → Run workflow) with the app address; it needs
+the repository secrets `PLAINIDIOM_API_KEY` and `PLAINIDIOM_ADMIN_KEY`, and keeps the CSV, HTML reports and graphs as an artifact
+(our four runs are in `bonus/loadtest/results/`). Kaggle (`bonus/notebooks/m3_bonus_loadtest.ipynb`) was tried first,
+but Kaggle cancels sessions that send heavy outside traffic.
 
 For the failure test, set **Replicas = 1** first: the admin switch acts on the replica that receives it.
 
@@ -85,7 +110,9 @@ A slow model can be simulated with `{"extra_delay_ms": 3000}` on `/admin/model`:
 timeout, then the fallback answers.
 
 ## 7. Live demo checklist
-1. `curl $HOST/readyz`: the model is `ok`.
+1. Open `$HOST/` in the browser (do not show the Railway Variables page or the keys on the projector). The status
+   line says model ok and generator on. Type a new sentence with the idiom in [[ ]] → **Rewrite**.
+   `curl $HOST/readyz` shows the same: the model is `ok`.
 2. One `/v1/select` call: `"mode": "scorer"`.
 3. Model off: `curl -X POST $HOST/admin/model -H "X-Admin-Key: <ADMIN_KEY>" -H "content-type: application/json" -d '{"enabled": false}'`.
    The same `/v1/select` call now answers with `"mode": "fallback_filter_first"`, and there is no error.
@@ -93,7 +120,7 @@ timeout, then the fallback answers.
 5. Show the load-test graphs, and the Railway Metrics and UptimeRobot screenshots.
 
 ## 8. Shut everything down after the demo (required by the rules)
-Railway: project → **Settings → Danger → Delete project**. UptimeRobot: delete the monitor. Optionally delete the
+Railway: project → **Settings → Danger → Delete project**. UptimeRobot: delete the monitor. Groq: delete the API key (console.groq.com → API Keys). Optionally delete the
 `plainidiom` package on GitHub.
 
 ---
