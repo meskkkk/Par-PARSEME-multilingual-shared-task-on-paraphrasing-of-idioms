@@ -1,0 +1,4 @@
+﻿run,identical to input,idiom not removed,idiom partly removed,words changed outside idiom,too short / too long,extra text / wrong format,other,total
+Run 1 (0 ex.),121,63,701,87,2,0,627,1601
+Run 2 (2 ex.),111,60,738,55,6,0,631,1601
+Run 3 (4 ex.),95,63,759,54,6,0,624,1601

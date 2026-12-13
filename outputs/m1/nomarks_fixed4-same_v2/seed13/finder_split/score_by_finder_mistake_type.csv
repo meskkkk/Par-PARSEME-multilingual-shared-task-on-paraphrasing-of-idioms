@@ -1,0 +1,7 @@
+﻿,this run: n,this run: score,this run: idiom left,Run 5: n,Run 5: score,Run 5: idiom left
+exact,342.0,37.33,201.0,342.0,88.05,20.0
+too short,77.0,49.87,38.0,77.0,86.85,8.0
+too long,321.0,28.1,220.0,321.0,59.57,111.0
+shifted,92.0,26.83,62.0,92.0,55.48,35.0
+wrong phrase,707.0,12.63,610.0,707.0,2.86,677.0
+nothing found,62.0,38.19,40.0,62.0,38.19,40.0

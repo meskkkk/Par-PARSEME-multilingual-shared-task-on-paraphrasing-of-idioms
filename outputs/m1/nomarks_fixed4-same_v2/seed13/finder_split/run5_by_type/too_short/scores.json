@@ -1,0 +1,86 @@
+{
+  "macro_masked_bertscore": 86.85,
+  "n_langs_divided_by": 11,
+  "share_idiom_not_removed": 0.1039,
+  "per_language": {
+    "EL": {
+      "masked_bertscore": 77.87,
+      "n_sentences": 11,
+      "n_idiom_not_removed": 1,
+      "diversity_entropy": 2.708,
+      "diversity_variety": 15,
+      "diversity_balance": 1.0
+    },
+    "FA": {
+      "masked_bertscore": 91.99,
+      "n_sentences": 1,
+      "n_idiom_not_removed": 0
+    },
+    "FR": {
+      "masked_bertscore": 93.72,
+      "n_sentences": 4,
+      "n_idiom_not_removed": 0,
+      "diversity_entropy": 1.946,
+      "diversity_variety": 7,
+      "diversity_balance": 1.0
+    },
+    "HE": {
+      "masked_bertscore": 94.76,
+      "n_sentences": 1,
+      "n_idiom_not_removed": 0
+    },
+    "JA": {
+      "masked_bertscore": 95.19,
+      "n_sentences": 4,
+      "n_idiom_not_removed": 0,
+      "diversity_entropy": 1.386,
+      "diversity_variety": 4,
+      "diversity_balance": 1.0
+    },
+    "LV": {
+      "masked_bertscore": 75.23,
+      "n_sentences": 6,
+      "n_idiom_not_removed": 1,
+      "diversity_entropy": 1.946,
+      "diversity_variety": 7,
+      "diversity_balance": 1.0
+    },
+    "PL": {
+      "masked_bertscore": 79.05,
+      "n_sentences": 6,
+      "n_idiom_not_removed": 1,
+      "diversity_entropy": 1.792,
+      "diversity_variety": 6,
+      "diversity_balance": 1.0
+    },
+    "PT": {
+      "masked_bertscore": 94.24,
+      "n_sentences": 6,
+      "n_idiom_not_removed": 0,
+      "diversity_entropy": 2.303,
+      "diversity_variety": 10,
+      "diversity_balance": 1.0
+    },
+    "RO": {
+      "masked_bertscore": 95.24,
+      "n_sentences": 1,
+      "n_idiom_not_removed": 0
+    },
+    "SL": {
+      "masked_bertscore": 78.44,
+      "n_sentences": 24,
+      "n_idiom_not_removed": 3,
+      "diversity_entropy": 3.611,
+      "diversity_variety": 37,
+      "diversity_balance": 1.0
+    },
+    "UK": {
+      "masked_bertscore": 79.62,
+      "n_sentences": 13,
+      "n_idiom_not_removed": 2,
+      "diversity_entropy": 2.813,
+      "diversity_variety": 17,
+      "diversity_balance": 0.993
+    }
+  }
+}

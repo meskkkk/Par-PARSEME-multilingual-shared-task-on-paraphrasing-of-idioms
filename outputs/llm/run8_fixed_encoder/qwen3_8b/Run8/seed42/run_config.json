@@ -1,0 +1,14 @@
+{
+ "run": "Run8",
+ "label": "4 fixed + encoder marks, Qwen3-8B",
+ "model": "Qwen/Qwen3-8B-AWQ",
+ "examples": "fixed",
+ "meaning": null,
+ "marks": "encoder",
+ "seed": 42,
+ "quantization": "awq",
+ "backend": "vllm",
+ "PROMPT_VERSION": "v2",
+ "TEMPERATURE": 0.2,
+ "MAX_TRIES": 3
+}

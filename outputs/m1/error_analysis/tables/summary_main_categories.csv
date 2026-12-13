@@ -1,0 +1,8 @@
+﻿category,Run 3 sentences,Run 3 %,Run 2 %,Run 1 %,scores 0?
+identical to input,95,5.9,6.9,7.6,yes
+idiom not removed,63,3.9,3.7,3.9,yes
+idiom partly removed,759,47.4,46.1,43.8,no
+words changed outside idiom,54,3.4,3.4,5.4,no
+too short / too long,6,0.4,0.4,0.1,no
+extra text / wrong format,0,0.0,0.0,0.0,no
+other,624,39.0,39.4,39.2,no

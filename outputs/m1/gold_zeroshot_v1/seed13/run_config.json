@@ -1,0 +1,33 @@
+{
+  "RUN_NAME": "gold_zeroshot_v1",
+  "N_EXAMPLES": 0,
+  "EXAMPLES_LANGUAGE": "same",
+  "PROMPT_VERSION": "v1",
+  "SEED": 13,
+  "USE_GOLD_IDIOM": true,
+  "MODEL_NAME": "Qwen/Qwen3-8B-AWQ",
+  "TEMPERATURE": 0.2,
+  "RETRY_TEMPERATURE": 0.5,
+  "TOP_P": 0.9,
+  "MAX_NEW_TOKENS": 200,
+  "MAX_TRIES": 3,
+  "EXAMPLE_POOL_SIZE": 8,
+  "EXAMPLE_SELECTION_SEED": 13,
+  "MAX_EXAMPLE_CHARS": 250,
+  "DEV_FOLDS": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "LIMIT_PER_FOLD": null,
+  "examples_file": "/kaggle/working/outputs/m1/fixed_examples/fixed_examples_same_sel13.json",
+  "prompt": {
+    "system_marked": "You remove idioms from {lang} sentences. The sentence contains one idiom, marked with [[ ]]. Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in {lang}. Answer with one sentence only: the rewritten sentence, without [[ ]], quotes, labels or explanations.",
+    "system_unmarked": "You remove idioms from {lang} sentences. The sentence contains one idiom (a group of words whose meaning is not the sum of its words). Replace only the idiom with plain, literal words that mean the same thing. Copy the rest of the sentence word for word; change a neighbouring word only if grammar requires it. Do not reuse the idiom's words. Write in {lang}. Answer with one sentence only: the rewritten sentence, without quotes, labels or explanations.",
+    "user": "{lang} sentence: {sentence}",
+    "retry": "Your sentence still contains the idiom \"{idiom}\". Rewrite it again: replace only the idiom with different, literal words and copy the rest of the sentence word for word. Answer with the sentence only.",
+    "retry_unmarked": "Your sentence still contains the idiom. Rewrite it again: replace only the idiom with different, literal words and copy the rest of the sentence word for word. Answer with the sentence only."
+  }
+}

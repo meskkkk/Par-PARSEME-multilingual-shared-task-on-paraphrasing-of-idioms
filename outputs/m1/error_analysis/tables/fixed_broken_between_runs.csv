@@ -1,0 +1,4 @@
+﻿comparison,score 0 fixed,score 0 broken,score 0 net,any error fixed,any error broken,category changed
+Run 1 (0 ex.) -> Run 2 (2 ex.),80,67,13,177,173,496
+Run 2 (2 ex.) -> Run 3 (4 ex.),53,40,13,111,118,320
+Run 1 (0 ex.) -> Run 3 (4 ex.),89,63,26,174,177,507
