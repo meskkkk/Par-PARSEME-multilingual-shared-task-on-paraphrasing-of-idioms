@@ -1,0 +1,137 @@
+[
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s3370",
+  "lang": "JA",
+  "source": "蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと大和言葉で呼ばれていた。",
+  "gold_minimal": "蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと和語で呼ばれていた。",
+  "prediction": "蝶、蛾もかつては蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと大和言葉で呼ばれていた。かはひらこ、ひひる、ひむしなどと大和言葉で呼ばれていた。",
+  "idiom_marks": "蝶、蛾もかつては[[、]]かはひらこ、ひひる、ひむしなどと大和言葉で呼ばれていた。",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "RO|. RO-testnou.33.folia.xml DCN-corola-10588",
+  "lang": "RO",
+  "source": "\"S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o astfel de exprimare.",
+  "gold_minimal": "S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o asemenea exprimare.",
+  "prediction": "\"S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o astfel de această exprimare.",
+  "idiom_marks": "\"S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o astfel [[de]] exprimare.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "FA|. formal-Persian-train.folia.xml train-s17",
+  "lang": "FA",
+  "source": "استفاده از بالش‌های پر برای بیماران مبتلا به آسم، مناسبتر از بالش‌های ساخته‌شده از الیاف‌ مصنوعی است.",
+  "gold_minimal": "استفاده از بالش‌های پر برای بیماران مبتلا به آسم، مناسبتر از بالش‌های الیاف‌ مصنوعی است.",
+  "prediction": "استفاده از استفاده از بالش‌های پر برای بیماران مبتلا به آسم، مناسبتر از بالش‌های ساخته‌ش‌های پر برای بیماران مبتلا به آسم، مناسبتر از بالش‌های ساخته‌شده از الیاف‌ مصنوعی است.",
+  "idiom_marks": "استفاده از [[بالش]]‌های پر برای بیماران مبتلا به آسم، مناسبتر از بالش‌های ساخته‌شده از الیاف‌ مصنوعی است.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "HE|. . autogen--3301",
+  "lang": "HE",
+  "source": "כמה מודעוּת שלא השקעתי בדבר הזה, הוא היה חזק ממני.",
+  "gold_minimal": "כמה מודעוּת שלא השקעתי בדבר הזה, לא יכולתי להתמודד איתו.",
+  "prediction": "כמה מודעוּת שלא השקעתי בדבר הזה, הוא היה מאוד חזק ממני.",
+  "idiom_marks": "כמה מודעוּת שלא השקעתי בדבר הזה, הוא היה [[חזק]] ממני.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s3237",
+  "lang": "JA",
+  "source": "民宿とは思えないほどの決め細やかなサービスと、バリエーションに富んだお料理でとても満足できましたよ!",
+  "gold_minimal": "民宿とは思えないほどの丁寧なサービスと、バリエーションに富んだお料理でとても満足できましたよ!",
+  "prediction": "民宿とは思えないほどの決め細やかなサービスと、バリエーションに富んだお料理でとても満足できたできましたよ!",
+  "idiom_marks": "民宿とは思えないほどの決め細やかなサービスと、バリエーションに富んだお料理でとても[[満足]]できましたよ!",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "HE|. . autogen--372",
+  "lang": "HE",
+  "source": "בדו\"ח נקבע בין השאר: \"איראן לא ניהלה את החקירות שלה בענייני בטיחות, פלילים ועוד באופן עצמאי, אובייקטיבי ושקוף באמת, ועדיין אין תשובות לשאלות קריטיות\".",
+  "gold_minimal": "בדו\"ח נקבע בין השאר: \"איראן לא ניהלה את החקירות שלה בענייני בטיחות, פלילים ועוד... בעצמם, אובייקטיבי ושקוף באמת, ועדיין אין תשובות לשאלות קריטיות\".",
+  "prediction": "החוקים של הבודד\"ח נקבעו בין השאר: \"איראן לא ניהלה את החקירות שלה בענייני בטיחות, פלילים ועוד באופן עצ\"ח נקבע בין השאר: \"איראן לא ניהלה את החקירות שלה בענייני בטיחות, פלילים ועוד באופן עצמאי, אובייקטיבי ושקוף באמת, ועדיין אין תשובות לשאלות קריטיות\".",
+  "idiom_marks": "[[בדו]]\"ח נקבע בין השאר: \"איראן לא ניהלה את החקירות שלה בענייני בטיחות, פלילים ועוד באופן עצמאי, אובייקטיבי ושקוף באמת, ועדיין אין תשובות לשאלות קריטיות\".",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "FA|. formal-Persian-train.folia.xml train-s1316",
+  "lang": "FA",
+  "source": "جنابعالی یکی از چهره‌های شاخص فرهنگی کشور نیز می‌باشید.",
+  "gold_minimal": "شما یکی از چهره‌های شاخص فرهنگی کشور نیز می‌باشید.",
+  "prediction": "جنابعالی یکی از شخصیت‌های شاخص فرهنگی کشور نیز می‌باشید.",
+  "idiom_marks": "جنابعالی یکی از [[چهره]]‌های شاخص فرهنگی کشور نیز می‌باشید.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "PL|http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843",
+  "lang": "PL",
+  "source": "Robert czekał już na mnie przy tym samym stoliku, przy którym spotkaliśmy się wczoraj rano.",
+  "gold_minimal": "Robert czekał już na mnie przy tym stoliku, przy którym spotkaliśmy się wczoraj rano.",
+  "prediction": "Robert czekał już na mnie przy tym samym stoliku, przy którym spotkaliśmy się wczoraj rano. samym stoliku, przy którym spotkaliśmy się wczoraj rano.",
+  "idiom_marks": "Robert czekał już na mnie przy [[tym]] samym stoliku, przy którym spotkaliśmy się wczoraj rano.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s3064",
+  "lang": "JA",
+  "source": "意外な年俸アップの陰に、横浜のアンバランスな選手構成がのぞく。",
+  "gold_minimal": "意外な年俸アップの陰に、横浜のアンバランスな選手の布陣がのぞく。",
+  "prediction": "意外な年俸の増加俸アップの陰に、横浜のアンバランスな選手構成がのぞく。",
+  "idiom_marks": "意外な[[年]]俸アップの陰に、横浜のアンバランスな選手構成がのぞく。",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "HE|. . autogen--860",
+  "lang": "HE",
+  "source": "כמה חברות תעופה ביטלו את הטיסות לווהאן.",
+  "gold_minimal": "כמה תאגידי תעופה ביטלו את הטיסות לווהאן.",
+  "prediction": "כמה חברות תעופה שונות ביטלו את הטיסות לווהאן.",
+  "idiom_marks": "כמה [[חברות תעופה]] ביטלו את הטיסות לווהאן.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "FA|. formal-Persian-train.folia.xml train-s981",
+  "lang": "FA",
+  "source": "یک نفر می‌رود خواستگاری و هفت‌تیر می‌کشد و یکی را می‌کشد.",
+  "gold_minimal": "یک نفر می‌رود خواستگاری و با تفنگ یکی را می‌کشد.",
+  "prediction": "یک نفر می‌رود خواستگاری و هفت‌روز می‌کشد و یکی را می‌کشد.",
+  "idiom_marks": "یک نفر می‌رود خواستگاری و هفت‌[[تیر]] می‌کشد و یکی را می‌کشد.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s2420",
+  "lang": "JA",
+  "source": "街なかで同じだけ食べて飲んだら結構なお値段になるはず。",
+  "gold_minimal": "街で同じだけ食べて飲んだら結構なお値段になるはず。",
+  "prediction": "その場所なかで同じだけ食べて飲んだら結構なお値段になるはず。",
+  "idiom_marks": "[[街]]なかで同じだけ食べて飲んだら結構なお値段になるはず。",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "PT|https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT008",
+  "lang": "PT",
+  "source": "Derrubando barreiras, o presidente quer reduzir o persistente desemprego, hoje em 10%.",
+  "gold_minimal": "Removendo o que impede o avanço, o presidente quer reduzir o persistente desemprego, hoje em 10%.",
+  "prediction": "Derrubando barreiras, o presidente quer reduzir o persistente taxa de desemprego, hoje em 10%.",
+  "idiom_marks": "Derrubando barreiras, o presidente quer reduzir o persistente [[desemprego]], hoje em 10%.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "FR|http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118",
+  "lang": "FR",
+  "source": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour récupérer 60 tonnes d'artillerie lourde qui avaient été capturées au Fort Ticonderoga.",
+  "gold_minimal": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour récupérer 60 tonnes d'armes lourdes qui avaient été capturées au Fort Ticonderoga.",
+  "prediction": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des chariots traîneaux pour récupérer 60 tonnes d'artillerie lourde qui avaient été capturées au Fort Ticonderoga.",
+  "idiom_marks": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent [[des]] traîneaux pour récupérer 60 tonnes d'artillerie lourde qui avaient été capturées au Fort Ticonderoga.",
+  "idiom_not_removed": true
+ },
+ {
+  "uid": "UK|. . news-22-190",
+  "lang": "UK",
+  "source": "Коли я прийшла на посаду, ще не була членом партії і мусила скласти фракційний мандат.",
+  "gold_minimal": "Коли я прийшла на посаду, ще не була членом партії і мусила відмовитись від фракційних зобов'язань.",
+  "prediction": "Коли я прийшла на посаду, не була членом партії і мусила скласти фракційний мандат, ще не була членом партії і мусила скласти фракційний мандат.",
+  "idiom_marks": "Коли я [[прийшла на посаду]], ще не була членом партії і мусила скласти фракційний мандат.",
+  "idiom_not_removed": true
+ }
+]

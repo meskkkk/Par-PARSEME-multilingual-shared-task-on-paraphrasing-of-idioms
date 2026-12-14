@@ -1,0 +1,137 @@
+[
+ {
+  "uid": "RO|. RO-testnou.14.folia.xml DCN-corola-92",
+  "lang": "RO",
+  "source": "Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care face tot posibilul pentru a o proteja de crudul adevăr și de ridicol.",
+  "gold_minimal": "Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care se străduiește să o protejeze de crudul adevăr și de ridicol.",
+  "prediction": "Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care încearcă tot posibilul pentru a o proteja de crudul adevăr și de ridicol.",
+  "idiom_marks": "Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care [[face tot posibilul]] pentru a o proteja de crudul adevăr și de ridicol.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "PT|https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005010_SENT022",
+  "lang": "PT",
+  "source": "Na madrugada desta quinta, por falta de quórum, o Congresso Nacional aprovou o texto-base, mas não concluiu a votação do projeto que revisa as metas fiscais de 2017 e de 2018 para um deficit de R$ 159 bilhões.",
+  "gold_minimal": "Na madrugada desta quinta, por falta de quórum, o Congresso Nacional aprovou o texto de referência, mas não concluiu a votação do projeto que revisa as metas fiscais de 2017 e de 2018 para um deficit de R$ 159 bilhões.",
+  "prediction": "Na madrugada desta quinta, por falta de quórum, o Congresso Nacional aprovou o texto que serve como base para a discussão, mas não concluiu a votação do projeto que revisa as metas fiscais de 2017 e de 2018 para um deficit de R$ 159 bilhões.",
+  "idiom_marks": "Na madrugada desta quinta, por falta de quórum, o Congresso Nacional aprovou o [[texto-base]], mas não concluiu a votação do projeto que revisa as [[metas]] fiscais de 2017 e de 2018 para um deficit de R$ 159 bilhões.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "LV|http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12782-p9s2",
+  "lang": "LV",
+  "source": "It sevišķi, ja ņem vērā Latvijas politiskās elites attieksmi pret Austrumlatviju.",
+  "gold_minimal": "It sevišķi, ievērojot Latvijas politiskās elites attieksmi pret Austrumlatviju.",
+  "prediction": "It sevišķi, ja Latvijas politiskās elites attieksme pret Austrumlatviju ir svarīga.",
+  "idiom_marks": "It sevišķi, ja [[ņem vērā]] Latvijas politiskās elites attieksmi pret Austrumlatviju.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s2238",
+  "lang": "JA",
+  "source": "わいわい楽しくやるときにおすすめ。",
+  "gold_minimal": "わいわい楽しむときにおすすめ。",
+  "prediction": "楽しくやるときにおすすめ。",
+  "idiom_marks": "[[わいわい]]楽しくやるときに[[おすすめ]]。",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "FR|http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+  "lang": "FR",
+  "source": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+  "gold_minimal": "Très engagé dans le mouvement luttant contre le nucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+  "prediction": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen wird der Teufel dich (littéralement « Le Diable t'emportera demain »).",
+  "idiom_marks": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen [[holt]] dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "EL|. EL-trialNonVMWE-UNSEEN.folia.xml 156",
+  "lang": "EL",
+  "source": "Ο παίκτης του Ηνίοχου ήταν εκτός εαυτού με τους ρέφερι της αναμέτρησης.",
+  "gold_minimal": "Ο παίκτης του Ηνίοχου ήταν έξαλλος με τους ρέφερι της αναμέτρησης.",
+  "prediction": "Ο παίκτης του Ηνίοχου ήταν απογονικός με τους ρέφερι της αναμέτρησης.",
+  "idiom_marks": "Ο παίκτης του Ηνίοχου ήταν [[εκτός εαυτού]] με τους ρέφερι της αναμέτρησης.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "FR|http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19",
+  "lang": "FR",
+  "source": "il remporte la course en 3 h 39 min 54 s (son record personnel et le record de la course).",
+  "gold_minimal": "il finit la course en premier en 3 h 39 min 54 s (son record personnel et le record de la course).",
+  "prediction": "il remporte la course en 3 h 39 min 54 s (son meilleur temps et le record de la course).",
+  "idiom_marks": "il remporte la course en 3 h 39 min 54 s (son [[record personnel]] et le record de la course).",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "LV|http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2273-p3s2",
+  "lang": "LV",
+  "source": "Gūsta vietā Madridē ieradās Angulēmas Margarita un, lai atbrīvotu brāli Francisku I, viņa lika lietā savu diplomātes un stāstnieces talantu.",
+  "gold_minimal": "Gūsta vietā Madridē ieradās Angulēmas Margarita un, lai atbrīvotu brāli Francisku I, viņa izmantoja savu diplomātes un stāstnieces talantu.",
+  "prediction": "Madridē ieradās Angulēmas Margarita un, lai atbrīvotu brāli Francisku I, viņa izmantotu savu diplomātes un stāstnieces talantu.",
+  "idiom_marks": "[[Gūsta]] vietā Madridē ieradās Angulēmas Margarita un, lai atbrīvotu brāli Francisku I, viņa [[lika lietā]] savu diplomātes un stāstnieces talantu.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "UK|. . news-28-32",
+  "lang": "UK",
+  "source": "Можна також згадати багатьох інших діячів, які жили до XVI століття, зокрема ранкову зірку Реформації Джона Вікліффа, Яна Гуса.",
+  "gold_minimal": "Можна також згадати багатьох інших діячів, які жили до XVI століття, зокрема видатних людей Реформації Джона Вікліффа, Яна Гуса.",
+  "prediction": "Можна також згадати багатьох інших діячів, які жили до XVI століття, зокрема першого діяча Реформації Джона Вікліффа, Яна Гуса.",
+  "idiom_marks": "Можна також згадати багатьох інших діячів, які жили до XVI століття, зокрема [[ранкову зірку]] Реформації Джона Вікліффа, Яна Гуса.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "JA|. JA_GSDLUW_train3.folia.xml train-s2208",
+  "lang": "JA",
+  "source": "当初からバウを気に入っている、暴力団の娘。",
+  "gold_minimal": "当初からバウを好んでいる、暴力団の娘。",
+  "prediction": "当初からバウが好きだった、暴力団の娘。",
+  "idiom_marks": "当初からバウを[[気に入]]っている、暴力団の娘。",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "EL|. EL-ingr-20240430-headlines-UNSEEN.folia.xml 123",
+  "lang": "EL",
+  "source": "Μια Ευρώπη σε κρίση στρώνει τον δρόμο για την Ακροδεξιά.",
+  "gold_minimal": "Μια Ευρώπη σε κρίση δημιουργεί προϋποθέσεις για την Ακροδεξιά.",
+  "prediction": "Μια Ευρώπη σε κρίση δημιουργεί τις προϋποθέσεις για την Ακροδεξιά.",
+  "idiom_marks": "Μια Ευρώπη σε κρίση [[στρώνει τον δρόμο]] για την Ακροδεξιά.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "PT|https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005069_SENT014",
+  "lang": "PT",
+  "source": "Que bom que a população está se posicionando contra uma das maiores barbáries cometidas contra o meio ambiente por este governo corrupto e medíocre!",
+  "gold_minimal": "Que bom que a população está se posicionando contra uma das maiores barbáries cometidas contra o ecossistema por este governo corrupto e medíocre!",
+  "prediction": "Que bom que a população está se posicionando contra uma das maiores barbáries cometidas contra o planeta por este governo corrupto e medíocre!",
+  "idiom_marks": "Que bom que a população está se posicionando contra uma das maiores barbáries cometidas contra o [[meio ambiente]] por este governo corrupto e medíocre!",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "PT|https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT025",
+  "lang": "PT",
+  "source": "O código tem quase 3.000 páginas e versa sobre áreas como salários, jornada de trabalho e padrões para a ventilação de escritórios.",
+  "gold_minimal": "O código tem quase 3.000 páginas e versa sobre áreas como salários, horas diárias de trabalho e padrões para a ventilação de escritórios.",
+  "prediction": "O código tem quase 3.000 páginas e versa sobre áreas como salários, tempo de trabalho e padrões para a ventilação de escritórios.",
+  "idiom_marks": "O código tem quase 3.000 páginas e versa sobre áreas como salários, [[jornada de trabalho]] e padrões para a ventilação de escritórios.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "UK|. . news-16-154",
+  "lang": "UK",
+  "source": "Кірілл Сєрєбрєнніков сидить за ґратами, решта — щось таке середнє, поперечне.",
+  "gold_minimal": "Кірілл Сєрєбрєнніков ув’язнений, решта — щось таке середнє, поперечне.",
+  "prediction": "Кірілл Сєрєбрєнніков ув'язнений, решта — щось таке середнє, поперечне.",
+  "idiom_marks": "Кірілл Сєрєбрєнніков [[сидить за ґратами]], решта — щось таке середнє, поперечне.",
+  "idiom_not_removed": false
+ },
+ {
+  "uid": "HE|. . autogen--976",
+  "lang": "HE",
+  "source": "לפי שעה הוא סובל רק מתסמינים הדומים לאלה של התקררות.",
+  "gold_minimal": "בנתיים, הוא סובל רק מתסמינים הדומים לאלה של התקררות",
+  "prediction": "לפי שעה הוא סובל רק מתסמינים הקשורים לאלה של התקררות.",
+  "idiom_marks": "לפי שעה הוא סובל רק מתסמינים [[הדומים]] לאלה של התקררות.",
+  "idiom_not_removed": false
+ }
+]
