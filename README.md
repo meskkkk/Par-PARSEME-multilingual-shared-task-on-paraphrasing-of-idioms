@@ -19,7 +19,7 @@ Code and outputs: <https://github.com/meskkkk/Par-PARSEME-multilingual-shared-ta
 | Baseline (gpt-oss-120b) | 70.69 | 20.1 % | 0.00 |
 | M1 few-shot | 66.89 ± 0.54 | 28.4 % | −3.80 |
 | M2 RAG | 69.47 ± 0.12 | 24.9 % | −1.22 |
-| M4 LoRA 4B (2 seeds) | 70.57 ± 0.62 | 24.0 % | −0.12 |
+| M4 LoRA 4B (2 seeds) | 73.75 ± 0.01 | 20.5 % | +3.06 |
 | **M3 RAG + best-pick** | **74.40 ± 0.27** | **15.5 %** | **+3.71** |
 | Oracle (best of 34, gold) | 83.21 ± 0.25 | 10.9 % | +12.52 |
 
@@ -32,6 +32,7 @@ All scores are macro masked BERTScore on 1,601 sentences, out-of-fold (seeds 13,
 | Baseline | 75.1 | 68.8 | 70.6 | 52.5 | 56.9 | 64.0 | 75.3 | 72.1 | 80.2 | 74.7 | 82.9 | 66.2 | 79.6 | 70.69 |
 | M2 RAG | 69.9 | 59.2 | 75.3 | 59.3 | 61.6 | 68.1 | 66.2 | 75.2 | 79.9 | 74.9 | 78.7 | 60.5 | 74.2 | 69.46 |
 | M3 best-pick | 78.4 | 65.5 | 75.4 | 69.6 | 64.5 | 82.5 | 74.5 | 75.1 | 82.4 | 76.1 | 81.4 | 63.3 | 78.6 | 74.41 |
+| M4 LoRA | 76.8 | 61.5 | 73.9 | 66.3 | 61.1 | 84.8 | 71.3 | 75.2 | 80.1 | 78.9 | 80.5 | 67.7 | 80.6 | 73.74 |
 
 ## Systems
 
@@ -117,17 +118,18 @@ every seed. +4.93 over M2, mostly through the second, different model (Omni).
 ### Model 4: LoRA fine-tuning
 
 Qwen3-4B in 4-bit NF4 with LoRA (rank 16, α=32) on all attention and MLP projections
-(33.0 M trainable parameters), trained one epoch per fold on the gold minimal and
-creative rewrites with Model 2's prompt design and k=6 retrieved examples.
-Scores **70.57 ± 0.62** (2 seeds: 42 and 2027).
+(33.0 M trainable parameters), trained 1.5 epochs per fold on the gold minimal and
+creative rewrites with Model 2's prompt design and k=4 retrieved examples. Decoding is
+greedy, with up to two sampled retries if the marked words remain and then a
+dictionary-swap fallback that replaces the marked span by its meaning.
+Scores **73.75 ± 0.01** (2 seeds: 42 and 2027).
 
 | System | Seed 42 | Seed 2027 | Idiom left |
 |---|---|---|---|
-| Qwen3-4B + RAG (control) | 57.45 | 56.82 | 38 % |
-| + LoRA, 1 ep., k=6 (M4) | 71.01 | 70.13 | 24 % |
-| + LoRA, 1.5 ep., k=4 | 67.91 | — | 26 % |
+| Qwen3-4B + RAG (control) | 67.91 | 67.73 | 26 % |
+| + LoRA, 1.5 ep., k=4 (M4) | 73.74 | 73.75 | 20.5 % |
 
-Training costs about 13 GPU-hours per seed on one T4.
+Training costs about 14–17 GPU-hours per seed on one T4.
 
 ### Design-choice ablation
 
@@ -141,7 +143,7 @@ Training costs about 13 GPU-hours per seed on one T4.
 | Learned scorer instead of first | +0.67 |
 | Omni's candidates (17 → 34) | +2.97 |
 | All of best-pick (M2 → M3) | +4.93 |
-| LoRA fine-tuning (M4 vs. its control) | +13.43 |
+| LoRA fine-tuning (M4 vs. its control) | +5.93 |
 
 ## Quick start
 
