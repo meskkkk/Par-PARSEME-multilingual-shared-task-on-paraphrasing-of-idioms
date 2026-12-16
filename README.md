@@ -253,6 +253,15 @@ and `score_predictions` rather than re-implementing them.
 * Allowed external data and models must still be confirmed on the official website.
 * Experiments ran on Kaggle (2×T4; vLLM 0.11.0); M4 on 1×T4.
 
+## Contributions
+
+| Team member | Contribution |
+|---|---|
+| Nada Saad | M1 (few-shot prompting) |
+| Adham Ashraf | M2 (retrieval-augmented generation) |
+| Basmala Moataz | M3 (RAG + best-pick selection) |
+| Mesk Khaled | M4 (LoRA fine-tuning) |
+
 ## Declaration of AI assistance
 
 As the course requires: the code in this repository's first version (shared parts,
